@@ -1,0 +1,604 @@
+ICICI BANK — CUSTOMER SERVICE ROLE-PLAY TRANSCRIPT
+Executive Assistant / New-Joiner Training Edition
+
+PURPOSE
+This document converts the questions and contextual answer material present in the accompanying ICICI Bank Personal Banking Knowledge Base into probable customer–executive conversations. It is a practice script for tone, clarity, listening and safe response habits. It is not an approved Bank script and must not override current product terms, internal circulars, tariffs, SOPs or authenticated customer records.
+
+IMPORTANT TRAINING RULE — GREETING AND CLOSING
+Every live customer interaction must begin with an appropriate greeting and end with a courteous closing, even when the middle of the conversation is short. The examples below intentionally show a greeting in the opening sample interactions and a closing in the final sample interactions. For the many middle examples, the greeting and closing are omitted to avoid repetitive training material. New joinees must add both in every real interaction.
+
+Suggested opening: “Good morning/afternoon/evening. Thank you for contacting ICICI Bank. My name is [Executive Name]. How may I assist you today?”
+Suggested closing: “Is there anything else I can help you with today? Thank you for contacting ICICI Bank. Have a good day.”
+If the customer is already authenticated or the channel has a prescribed opening, follow the approved channel-specific script.
+
+RESPONSE AND SAFETY RULES
+- Verify identity through the Bank-approved authentication process before discussing account-specific information or initiating a service request.
+- Never ask for or disclose an OTP, ATM PIN, UPI PIN, CVV, Net Banking password, full card credentials or remote-access permission.
+- Do not guarantee loan approval, credit limit, interest rate, fee waiver, insurance claim outcome, investment return or turnaround time.
+- Explain general product information freely, but route account-specific, disputed, fraud-related, legal, deceased-customer, investment-suitability and insurance-claim matters to the authorised team.
+- Where a response depends on product variant, location, customer eligibility or current charges, check the latest official source before quoting a figure.
+- Use plain language. Answer the question first, then explain conditions and the next step.
+
+======================================================================
+PROBABLE CUSTOMER–EXECUTIVE CONVERSATIONS
+======================================================================
+
+INTERACTION 001
+CUSTOMER: Good morning. I would like to understand how I can use ICICI Bank Net Banking.
+EXECUTIVE: Good morning. Thank you for contacting ICICI Bank. I will be happy to help. Net Banking is an online service that lets eligible customers access banking services through the Bank’s official website after authentication. Depending on your account and eligibility, you may be able to view balances and statements, transfer funds, pay bills and raise service requests. Please use only the official ICICI Bank website and never share your password or OTP with anyone.
+
+INTERACTION 002
+CUSTOMER: I have entered my User ID and mobile number correctly, but I am still unable to generate the unique number. What should I do?
+EXECUTIVE: Please recheck that the User ID is correct and that the mobile number entered is the same number registered with the Bank. If the issue continues, please contact ICICI Bank Customer Care through the official contact details. The FAQ information available for this issue mentions service hours of 7:00 a.m. to 9:00 p.m.; I would verify the current timings before relying on them.
+
+INTERACTION 003
+CUSTOMER: I am unable to use online password generation for my Credit Card, Loan or Demat Account. Can you assist?
+EXECUTIVE: The password-generation facility described in the FAQ is intended for ICICI Bank Savings Account holders. For a Credit Card, Loan or Demat relationship, please use the relevant product-specific support channel or contact Customer Care. For your security, please do not share your existing password or any OTP with me.
+
+INTERACTION 004
+CUSTOMER: What is an ICICI Bank Savings Account?
+EXECUTIVE: A Savings Account is a deposit account that allows a customer to keep money with the Bank, earn interest on eligible balances and access funds through permitted channels such as ATM, debit card, UPI, Net Banking, iMobile, cheque and branch services. It is generally used for day-to-day money management, receiving funds, making payments and maintaining savings.
+EXECUTIVE: May I help you with anything else?
+
+INTERACTION 005
+CUSTOMER: What minimum balance is required?
+EXECUTIVE: The reviewed FAQ page displays the following Monthly Average Balance (MAB) requirements for a new Savings Account: - Metro and urban locations: Rs. 15,000 - Semi-urban locations: Rs. 7,500 - Rural locations: Rs. 2,500 The page also identifies exemptions for: - customers meeting programme eligibility criteria; - pensioners receiving pension in their ICICI Bank Savings Accounts; and - students of select institutes. Critical handling: - These figures are source-page values observed on 2 December 2026, not a universal rule for every Savings Account variant. - Confirm the exact account variant, location classification, opening date, programme eligibility and current tariff before advising a customer. - Explain that MAB is an average over the month, not necessarily a requirement to keep the full amount every single day. - Explain any non-maintenance charge only from the current Schedule of Charges.
+EXECUTIVE: May I help you with anything else?
+
+INTERACTION 006
+CUSTOMER: What are the benefits of a Savings Account?
+EXECUTIVE: The Bank FAQ identifies: - interest earnings on idle funds; - digital banking through UPI, Net Banking and iMobile; - ATM withdrawals, cheque payments and debit-card transactions; - eligible lifestyle, shopping and travel offers; and - a secure place to maintain emergency funds. Explain that benefits, offers and transaction limits can vary by account variant and customer eligibility.
+
+INTERACTION 007
+CUSTOMER: How is Savings Account interest calculated?
+EXECUTIVE: The reviewed FAQ states that interest is calculated on the daily end-of-day balance and credited quarterly. Rates vary by balance slab. Customers should check the current official interest-rate page or applicable Bank circular for the latest rate. Do not quote an old rate from memory. Interest rate is not necessarily the same for every balance slab or product.
+
+INTERACTION 008
+CUSTOMER: Can a customer open multiple Savings Accounts?
+EXECUTIVE: Yes. The reviewed FAQ states that a customer may open more than one Savings Account for different financial needs, subject to the balance and compliance requirements applicable to each account.
+
+INTERACTION 009
+CUSTOMER: Can a minor have a Savings Account?
+EXECUTIVE: The FAQ identifies different minor-account operating arrangements, including: - self-operated account with guardian consent; - guardian-operated account on behalf of the minor; and - self-operated account without guardian consent, where the product's conditions permit. The correct mode depends on the minor's age, product rules, guardian documentation and Bank policy. Do not assume all minors can independently operate all account types.
+
+INTERACTION 010
+CUSTOMER: What is a Basic Savings Bank Deposit Account (BSBDA)?
+EXECUTIVE: A BSBDA is a basic, zero-minimum-balance deposit account designed to support financial inclusion. The reviewed FAQ describes a complimentary debit card, essential limited monthly transactions, no minimum balance requirement and access to digital banking / ATM services on request. Do not describe a BSBDA as having unlimited free transactions. Check the current regulatory and Bank terms for permitted services and limits. C8. Other common customer questions — contextual training
+
+INTERACTION 011
+CUSTOMER: What is the difference between a Savings Account and a Current Account?
+EXECUTIVE: A: A Savings Account is primarily intended for personal savings and routine transactions. A Current Account is generally designed for business and higher-volume transactional needs. Eligibility, interest, balance and charges differ.
+
+INTERACTION 012
+CUSTOMER: What is a joint Savings Account?
+EXECUTIVE: A: An account held by two or more individuals. The operating mandate (for example, jointly or either-or-survivor) determines how transactions and servicing are permitted. Verify the mandate before explaining who can operate the account.
+
+INTERACTION 013
+CUSTOMER: What happens if the customer does not maintain the required balance?
+EXECUTIVE: A: Applicable charges may be levied depending on the account variant and tariff. Confirm the shortfall calculation and current charge before quoting an amount.
+
+INTERACTION 014
+CUSTOMER: How can a customer get an account statement?
+EXECUTIVE: A: Direct the customer to the authenticated Net Banking / iMobile statement journey or branch service, as applicable. Explain the available date range and statement format only after checking the current channel functionality.
+
+INTERACTION 015
+CUSTOMER: Can the customer update mobile number, email or address?
+EXECUTIVE: A: Yes, subject to authentication and the Bank's prescribed update process. Some changes may require additional verification or branch documentation.
+
+INTERACTION 016
+CUSTOMER: What is a Salary Account?
+EXECUTIVE: A Salary Account is a bank account arranged for salary credits from an employer. It may provide account, debit-card, service and relationship benefits according to the employer arrangement and account variant.
+
+INTERACTION 017
+CUSTOMER: Do Salary Account customers receive a debit card?
+EXECUTIVE: The FAQ answers yes.
+
+INTERACTION 018
+CUSTOMER: Are debit-card charges applicable?
+EXECUTIVE: The reviewed FAQ states that the debit card offered with a Salary Account is complimentary except for the Regular Salary Account. Confirm the exact variant and current debit-card tariff before advising on issuance, annual fee, replacement or other charges.
+
+INTERACTION 019
+CUSTOMER: Does the Salary Account come with a cheque book?
+EXECUTIVE: The FAQ answers yes. Cheque-book issuance and delivery remain subject to account eligibility and the Bank's current process.
+
+INTERACTION 020
+CUSTOMER: Are insurance benefits available?
+EXECUTIVE: The reviewed FAQ states that salaried customers receiving salary credits in an ICICI Bank account may receive Personal Accidental Death Insurance and Air Accidental Death Insurance based on the Salary Account variant. Important: - Do not imply that every salary account has identical cover. - Cover may depend on account variant, salary-credit conditions, policy wording, coverage limits, exclusions and claim documentation. - A claim decision is made under the applicable insurance policy, not by a general FAQ response. - Refer the customer to the current variant-specific insurance terms and claims process.
+
+INTERACTION 021
+CUSTOMER: Is a Relationship Manager assigned?
+EXECUTIVE: The FAQ states that an RM is assigned to salaried customers based on the account variant. Do not promise an RM for every variant. Verify the customer's account programme.
+
+INTERACTION 022
+CUSTOMER: Can a customer continue using the Salary Account after changing jobs?
+EXECUTIVE: The FAQ states that the customer can continue using the same account after changing jobs. The customer should provide the account details to the new employer's HR/payroll team and update employer information through the iMobile app. The reviewed page gives this route: - Log in to ICICI Bank iMobile. - Go to Services. - Select Account Services. - Choose the option to convert to Salary Account / update employer, as displayed in the app. Because app menus can change, guide customers using the current in-app labels.
+
+INTERACTION 023
+CUSTOMER: What if salary credits stop?
+EXECUTIVE: Explain that the account may be treated according to the Bank's applicable salary-account conversion / non-salary rules if salary credits stop for the prescribed period. Do not invent a conversion period or charge. Check the current account terms and contact the servicing team if the customer needs an account-specific answer. D9. Common salary-account scenarios - Salary not credited: verify employer payroll date, employer file status and account status; route to employer HR/payroll where the Bank has not received the credit. - Employer changed: update employer details and ensure the new employer has the correct account information. - Debit-card fee query: verify salary variant and current tariff. - Insurance query: identify variant and policy, then refer to the insurer / claims channel for coverage interpretation. - RM query: verify whether RM assignment is part of the customer's account programme.
+
+INTERACTION 024
+CUSTOMER: What is a Credit Card?
+EXECUTIVE: A Credit Card is a payment instrument that allows a customer to make purchases using a pre-approved credit limit. The customer repays the amount spent according to the monthly statement and due date. The customer may pay the total amount due or at least the minimum amount due. Paying only the minimum amount does not mean the remaining balance is interest-free; interest and applicable charges may accrue under the card terms.
+
+INTERACTION 025
+CUSTOMER: What are the advantages of a Credit Card?
+EXECUTIVE: The FAQ lists: - convenient and secure payments; - an interest-free credit period, depending on the billing cycle and purchase date; - reward points and/or cashback; - EMI payment options; - credit-score building through responsible use; - shopping offers; and - concierge services on eligible cards. Clarify that benefits vary by card variant and merchant / offer terms.
+
+INTERACTION 026
+CUSTOMER: What is the validity period?
+EXECUTIVE: The reviewed FAQ states that ICICI Bank Credit Cards may have validity of up to seven years. The expiry date printed on the card / available in the Bank's official channels is controlling for an individual card.
+
+INTERACTION 027
+CUSTOMER: What is the credit period?
+EXECUTIVE: The reviewed FAQ states that the credit period typically ranges between 18 and 48 days depending on the billing cycle and purchase date. This is not a fixed number of days for every transaction. A purchase made just before the statement date may have a shorter period than one made just after it.
+
+INTERACTION 028
+CUSTOMER: What types of Credit Cards are available?
+EXECUTIVE: The FAQ groups cards into categories such as: - lifestyle; - travel; - shopping; - fuel; - co-branded; - business; - student; - airport-lounge benefit; and - entry-level cards. Do not recommend a card solely on the basis of a broad category. Check current features, fees, exclusions, reward caps and eligibility.
+
+INTERACTION 029
+CUSTOMER: Why may a Credit Card application be rejected?
+EXECUTIVE: The reviewed FAQ lists possible reasons: - insufficient credit history; - low credit score; - inadequate income; - incorrect or incomplete documents; - multiple recent credit applications; or - not meeting the Bank's internal eligibility criteria. The exact internal credit assessment parameters may not be disclosed. Do not promise reconsideration or tell the customer that a particular score guarantees approval.
+
+INTERACTION 030
+CUSTOMER: Does CIBIL score affect eligibility?
+EXECUTIVE: Yes. A good credit score and repayment history may improve the chance of approval and may support a higher limit. Poor or inconsistent repayment behaviour may reduce eligibility. Approval remains subject to the Bank's assessment.
+
+INTERACTION 031
+CUSTOMER: Is PAN required?
+EXECUTIVE: The reviewed FAQ states that PAN is mandatory for Credit Card issuance. PAN and identity / KYC requirements must be completed in line with applicable regulatory guidelines.
+
+INTERACTION 032
+CUSTOMER: Will the customer be informed if the application is rejected?
+EXECUTIVE: The FAQ states that the customer will receive communication with broad reasons, such as eligibility or documentation issues. Exact internal credit criteria may not be disclosed.
+
+INTERACTION 033
+CUSTOMER: How can the customer track an application?
+EXECUTIVE: The FAQ identifies the "Track My Application" option on the ICICI Bank website or iMobile app. The customer may need the registered mobile number, application number or reference details.
+
+INTERACTION 034
+CUSTOMER: Can a customer apply while having an existing loan?
+EXECUTIVE: Yes, the FAQ states that an active loan does not automatically prevent a Credit Card application. Approval depends on the overall credit profile, repayment history, income stability and existing debt obligations.
+
+INTERACTION 035
+CUSTOMER: Can students, NRIs or retired customers apply?
+EXECUTIVE: The FAQ describes: - eligible final-year students of select institutes under specific programmes; - NRI customers, subject to product availability and regulatory documentation; and - retired individuals based on pension income, savings or potentially a secured card against a Fixed Deposit. All are subject to product-specific eligibility and verification.
+
+INTERACTION 036
+CUSTOMER: What if the customer has no credit score?
+EXECUTIVE: The FAQ suggests that an eligible customer may consider a secured Credit Card against a Fixed Deposit or an entry-level card, subject to Bank criteria. Responsible usage and timely repayment can help establish credit history over time. E14. Essential Credit Card explanations Statement: Periodic record of transactions, fees, interest, payments and total amount due. Total Amount Due: Full amount payable for the statement cycle. Minimum Amount Due: Minimum payment required to avoid certain delinquency consequences; paying it alone can leave a revolving balance and attract interest. Due Date: Last date to make the required payment for the statement cycle. Credit Limit: Maximum approved outstanding exposure, subject to available limit. Available Limit: Credit limit less utilised / pending amounts, subject to Bank systems. Cash Advance: Cash withdrawal using a credit card; charges and interest may apply from the transaction date. EMI Conversion: Conversion of an eligible purchase or outstanding amount into instalments, subject to eligibility, fees and interest. Dispute: A request to investigate an unrecognised or incorrect transaction; the customer should report promptly through official channels. E15. High-risk Credit Card queries Escalate / use the approved workflow for: - unauthorised transactions or suspected card compromise; - disputed merchant transactions; - card blocked or retained by ATM; - … [Refer to the relevant knowledge-base section and current official policy for full conditions.]
+
+INTERACTION 037
+CUSTOMER: What is an ICICI Bank Debit Card?
+EXECUTIVE: A Debit Card is linked to an eligible Savings or Current Account. It allows the customer to withdraw cash at ATMs, pay at merchant POS terminals and make online payments in India or internationally where enabled. Unlike a Credit Card, a normal debit-card purchase generally draws on the linked account balance, subject to holds, limits and authorisations.
+
+INTERACTION 038
+CUSTOMER: What benefits do Debit Cards provide?
+EXECUTIVE: The reviewed FAQ identifies: - cashless payments; - contactless Tap-and-Pay; - OTP-based online authentication where applicable; and - partner offers. F3. Common Debit Card support scenarios Card not working: - Determine whether the issue is ATM, POS, contactless, online or international usage. - Check whether the card is active, expired, blocked or disabled for the transaction type. - Check transaction controls / limits through the official authenticated channel. - Refer repeated declines or suspected compromise to the Bank's card support team. Lost or stolen card: - Treat as urgent. - Direct the customer to block the card immediately through the official app, Net Banking or Customer Care route. - Follow the Bank's process for replacement and dispute reporting. - Do not delay blocking while trying multiple low-priority troubleshooting steps. International usage: - International usage may need to be enabled and is subject to card variant, network acceptance, limits, currency conversion and charges. - Do not assume every debit card is enabled for international transactions by default. Contactless: - Tap-and-Pay is available on supported cards and terminals, subject to transaction limits and security controls. - Refer to the current card terms for contactless thresholds and authentication rules.
+
+INTERACTION 039
+CUSTOMER: What is a Forex Prepaid Card?
+EXECUTIVE: A Forex Prepaid Card, also called a Travel Card, is a reloadable prepaid card on which foreign currency can be loaded. It can be used abroad for eligible retail purchases, ATM cash withdrawals and online transactions. It provides a controlled alternative to carrying large amounts of cash.
+
+INTERACTION 040
+CUSTOMER: What is a Multi-Currency Forex Prepaid Card?
+EXECUTIVE: The reviewed FAQ describes a single prepaid card that can hold multiple foreign-currency wallets. It states that up to 15 currencies may be loaded, with the appropriate currency used for transactions in the relevant country, subject to product terms and currency availability.
+
+INTERACTION 041
+CUSTOMER: What payments can be made using the Forex Prepaid Card?
+EXECUTIVE: The FAQ identifies: - shopping at merchant outlets; - hotels and restaurants; - cab payments and car rentals; - travel bookings; - online purchases on international websites; and - cash withdrawals at supported ATMs. G4. Customer questions and explanations
+
+INTERACTION 042
+CUSTOMER: Is a Forex Card the same as a debit card?
+EXECUTIVE: A: No. A Forex Prepaid Card is loaded with foreign currency in advance. A debit card typically draws from a linked deposit account. Product controls, currency conversion and fees differ.
+
+INTERACTION 043
+CUSTOMER: Can the card be used in any country?
+EXECUTIVE: A: Acceptance depends on the card network, country restrictions, merchant / ATM acceptance, currency wallet and product rules. Customers should check destination-country restrictions before travel.
+
+INTERACTION 044
+CUSTOMER: What if the required currency is not loaded?
+EXECUTIVE: A: A cross-currency conversion may apply, depending on the card's supported wallets and terms. Confirm the applicable conversion method and fee from the current product terms.
+
+INTERACTION 045
+CUSTOMER: Can the card be reloaded?
+EXECUTIVE: A: It is a reloadable product, but reload methods, limits, documentation and timing depend on the card variant and applicable foreign-exchange rules.
+
+INTERACTION 046
+CUSTOMER: What should a customer do if the card is lost abroad?
+EXECUTIVE: A: Direct the customer to the official emergency card-blocking / customer support route immediately. Do not ask them to share PIN, CVV or OTP.
+
+INTERACTION 047
+CUSTOMER: What happens to unused currency?
+EXECUTIVE: A: Explain that encashment / refund / transfer of residual balance is subject to product rules, foreign-exchange regulations, documentation and applicable fees. Do not promise a rate or instant refund. G5. Foreign-exchange compliance Foreign exchange transactions are governed by applicable Indian law, RBI directions and the Bank's product controls. Do not advise a customer to split transactions, misstate travel purpose or bypass documentation / limits. Refer complex LRS, business travel, cash withdrawal or remittance questions to the authorised forex team.
+
+INTERACTION 048
+CUSTOMER: What is an ICICI Bank Prepaid Card and how does it work?
+EXECUTIVE: A prepaid card is a cashless payment instrument funded in advance. The customer can generally spend only the amount loaded, subject to card limits and permitted usage. It may be used at POS terminals, online and, for selected variants, ATMs. Reloading is possible through authorised channels where supported. The reviewed FAQ identifies multiple formats, including reloadable, gift, corporate and transit cards.
+
+INTERACTION 049
+CUSTOMER: What are the key benefits?
+EXECUTIVE: The FAQ describes: - controlled spending and budgeting; - reduced cash handling; - online and in-store payments; - chip-and-PIN / OTP protection, where applicable; - quick issuance and limited documentation for some variants; - reload and balance-check facilities for supported products; and - use for gifting, travel, corporate payouts, reimbursements and everyday expenses.
+
+INTERACTION 050
+CUSTOMER: How is a prepaid card different from a Credit Card?
+EXECUTIVE: A prepaid card uses funds loaded in advance. A Credit Card provides access to a Bank-approved credit line that must be repaid. Prepaid spending is limited by available loaded balance and card controls; credit-card spending is limited by the approved credit limit and account status.
+
+INTERACTION 051
+CUSTOMER: How is a prepaid card different from a Debit Card?
+EXECUTIVE: A prepaid card is funded separately by loading value onto the card. A debit card is linked to a deposit account and generally debits that account for transactions. H5. Common prepaid-card support - Balance enquiry: use the official card portal / app / channel applicable to the card. - Reload: use only authorised reload channels and check limits / fees. - Refund: explain that refund processing depends on merchant, network and card programme rules. - Lost card: block promptly through the approved card support channel. - Expiry: check the printed expiry and programme-specific balance handling rules. - Corporate / gift / transit card: identify the programme sponsor and card variant before giving instructions; rules may differ materially.
+
+INTERACTION 052
+CUSTOMER: What is a Personal Loan?
+EXECUTIVE: A Personal Loan is an unsecured credit facility. The customer does not normally pledge a specific asset as collateral. The loan is repaid through EMIs over an agreed tenure.
+
+INTERACTION 053
+CUSTOMER: What can a Personal Loan be used for?
+EXECUTIVE: The FAQ lists purposes such as travel, wedding expenses, home renovation, medical bills and debt consolidation. Actual end-use must comply with the loan agreement and Bank policy.
+
+INTERACTION 054
+CUSTOMER: How can a customer apply online?
+EXECUTIVE: The FAQ identifies the ICICI Bank website, Net Banking and iMobile app as application channels. The online journey may include digital KYC and document submission, subject to eligibility and system availability.
+
+INTERACTION 055
+CUSTOMER: What loan amount is available?
+EXECUTIVE: The reviewed FAQ displays a range of Rs. 50,000 to Rs. 50,00,000, depending on income and eligibility. Treat this as a page-specific indicative range, not a promise or pre-approved offer. The final amount is subject to the Bank's credit assessment and current product policy.
+
+INTERACTION 056
+CUSTOMER: What is the repayment tenure?
+EXECUTIVE: The FAQ states that typical tenure ranges from 12 to 72 months. It also describes instant personal-loan tenure as potentially ranging from 6 to 72 months. Product variant and offer conditions must be checked before quoting a tenure.
+
+INTERACTION 057
+CUSTOMER: Can the loan be obtained without visiting a branch?
+EXECUTIVE: The FAQ describes a digital application journey using e-KYC and online documentation. Some customers or cases may still require additional verification or documentation.
+
+INTERACTION 058
+CUSTOMER: How soon is the loan disbursed?
+EXECUTIVE: The reviewed FAQ states that, once approved, disbursal is usually within 24–72 hours. This is not a guaranteed service-level commitment for every application. Disbursal depends on completion of checks, acceptance of terms, documentation and operational processing.
+
+INTERACTION 059
+CUSTOMER: What determines the EMI?
+EXECUTIVE: The EMI depends primarily on: - principal amount borrowed; - applicable interest rate; - repayment tenure; and - repayment structure / fees, where relevant. A longer tenure may reduce the EMI but increase total interest paid. A shorter tenure may increase EMI but reduce the repayment period. Use the official Bank calculator and final sanction terms.
+
+INTERACTION 060
+CUSTOMER: What does the agent need to explain?
+EXECUTIVE: - Unsecured means no specific asset is pledged as collateral, but the borrower remains legally obligated to repay. - Eligibility is not approval. - An indicative calculator result is not a sanction. - The final interest rate, processing fee, tenure, EMI and foreclosure / part-payment conditions are those in the sanction letter and loan agreement. - A missed EMI may lead to overdue charges, credit-bureau impact and collection activity under applicable policy. I10. Escalation topics Escalate disputes about loan sanction, disbursal delay, EMI debit, repayment allocation, foreclosure amount, NOC, credit-bureau reporting, collection conduct, deceased borrower or hardship arrangements.
+
+INTERACTION 061
+CUSTOMER: What is a Home Loan and how does it work?
+EXECUTIVE: A Home Loan is a secured loan used for purchasing or renovating property. The property is generally mortgaged / secured in favour of the lender as per the loan documentation. The process includes application, document submission, property verification, credit assessment, approval, agreement execution, disbursal and EMI repayment.
+
+INTERACTION 062
+CUSTOMER: What types of Home Loans are offered?
+EXECUTIVE: The reviewed FAQ lists: - Home Purchase Loan; - Home Construction Loan; - Home Improvement Loan; - Home Loan Balance Transfer; and - Top-Up Loan.
+
+INTERACTION 063
+CUSTOMER: Can a customer get a loan for an under-construction property?
+EXECUTIVE: Yes. The FAQ states that ICICI Bank lends for under-construction properties and disbursement is made according to builder construction milestones, subject to approval and the loan agreement.
+
+INTERACTION 064
+CUSTOMER: What types of car loans are offered?
+EXECUTIVE: The FAQ lists: - New Car Loan; - Used Car Loan; - Car Loan Refinance; - Loan Against Car; and - Car Loan Top-Up.
+
+INTERACTION 065
+CUSTOMER: What loan amount and tenure are available?
+EXECUTIVE: The reviewed FAQ states a minimum loan amount of Rs. 1 lakh and financing of up to 100% of the on-road price, subject to eligibility. It states a tenure of up to seven years (84 months). These are indicative page values and must be verified for the specific vehicle, borrower and current policy.
+
+INTERACTION 066
+CUSTOMER: Can the customer apply online?
+EXECUTIVE: Yes. The FAQ identifies the ICICI Bank website and iMobile Pay app. It describes digital document upload and application-status tracking.
+
+INTERACTION 067
+CUSTOMER: Can an existing car loan be transferred?
+EXECUTIVE: Yes. The FAQ states that a refinance / balance-transfer option is available, subject to eligibility and assessment.
+
+INTERACTION 068
+CUSTOMER: How can a customer approach the Bank?
+EXECUTIVE: The FAQ lists online application, Direct Sales Agents, branches and 24-hour Customer Care as contact routes. Confirm current availability and official contact information before directing the customer.
+
+INTERACTION 069
+CUSTOMER: What documents are required for salaried applicants?
+EXECUTIVE: The reviewed FAQ lists: - identity proof; - address proof; - salary slips; and - six-month bank statements. The final checklist may differ by applicant profile, loan type, vehicle and underwriting requirements.
+
+INTERACTION 070
+CUSTOMER: Who can apply?
+EXECUTIVE: The FAQ states that salaried and self-employed individuals with stable income can apply. Approval depends on credit, income, age, vehicle, documentation and Bank policy. K8. Common car-loan queries - New versus used vehicle: used-car valuation, age and condition may affect eligibility and terms. - Dealer disbursal: confirm the approved dealer / seller and documentation. - Foreclosure: obtain a current foreclosure statement; do not estimate from the original EMI. - Hypothecation removal: follow the Bank's loan-closure and vehicle-RC update process. - Insurance: loan approval and motor-insurance coverage are separate matters; do not imply that a loan automatically covers all risks.
+
+INTERACTION 071
+CUSTOMER: What is an Education Loan?
+EXECUTIVE: An Education Loan helps fund academic expenses such as tuition, books, travel, accommodation and other study-related costs. The reviewed FAQ describes financing for studies in India and abroad.
+
+INTERACTION 072
+CUSTOMER: What expenses can be covered?
+EXECUTIVE: The FAQ lists: - tuition fees; - examination fees; - books; - laptop, if required; - travel tickets; - living expenses; and - hostel charges. The exact admissible expenses depend on the course, institution, loan structure and documentation.
+
+INTERACTION 073
+CUSTOMER: Is the loan available for foreign studies?
+EXECUTIVE: Yes. The reviewed FAQ states that loans are available for undergraduate, postgraduate, professional and PhD programmes abroad, subject to eligibility and institution / course acceptance. L5. Customer questions to anticipate - Is admission mandatory? The source FAQ identifies confirmed admission as an eligibility condition. - Can the loan cover living expenses? The source FAQ lists living expenses among possible covered costs. - Does the Bank pay the student or institution? Explain the disbursement route only after checking the sanction and fee-payment arrangement. - Is collateral required? Do not provide a blanket answer; collateral / co-applicant conditions depend on amount, course, applicant and current policy. - When does repayment begin? Check the sanction terms for moratorium, interest servicing and repayment commencement. - Can a loan be taken for an overseas institution? Confirm that the institution and course meet Bank criteria. L6. Explain moratorium carefully A moratorium is a defined period during which regular principal repayment may be deferred under the loan terms. It does not automatically mean interest is waived. Always refer to the sanction letter for interest accrual, servicing and repayment start date.
+
+INTERACTION 074
+CUSTOMER: What is an ICICI Bank Gold Loan?
+EXECUTIVE: A Gold Loan is a secured loan against pledged gold ornaments. The amount depends on factors including gold purity, net eligible weight, valuation and applicable loan-to-value limits. The pledged gold is held securely until repayment and completion of release formalities.
+
+INTERACTION 075
+CUSTOMER: How does it work?
+EXECUTIVE: The customer visits a branch offering Gold Loan services. The Bank assesses the gold, completes required checks and determines the eligible loan amount. The gold is pledged as security and the loan is disbursed subject to approval. On full repayment and completion of formalities, the pledged gold is returned.
+
+INTERACTION 076
+CUSTOMER: What gold is accepted?
+EXECUTIVE: The reviewed FAQ states that gold jewellery / ornaments with purity between 18 and 22 carats are accepted and gold coins may be accepted up to 50 grams at borrower level. These are page-specific values and must be checked against current Bank policy and the branch's product availability. M5. Customer questions
+
+INTERACTION 077
+CUSTOMER: Is the loan amount based on the jewellery's purchase bill?
+EXECUTIVE: A: No. The Bank's eligible valuation process, purity, net gold weight and applicable rules determine the eligible amount. A retail purchase bill is not a substitute for Bank valuation.
+
+INTERACTION 078
+CUSTOMER: Can stones and other non-gold components count toward value?
+EXECUTIVE: A: Do not assume they do. The Bank's valuation method determines eligible net gold content and value.
+
+INTERACTION 079
+CUSTOMER: When is gold returned?
+EXECUTIVE: A: After all dues and applicable charges are paid and the Bank's release process is completed.
+
+INTERACTION 080
+CUSTOMER: What if the customer cannot repay?
+EXECUTIVE: A: Explain that the gold is collateral and default may lead to recovery / auction action under the loan agreement and applicable law. Escalate immediately; do not speculate about dates or outcomes.
+
+INTERACTION 081
+CUSTOMER: Can a customer get a top-up or renew the loan?
+EXECUTIVE: A: Only if the product rules and current eligibility permit it. Check the account and current policy.
+
+INTERACTION 082
+CUSTOMER: What is Loan Against Securities (LAS)?
+EXECUTIVE: LAS allows a customer to borrow by pledging eligible financial securities as collateral, instead of selling those investments.
+
+INTERACTION 083
+CUSTOMER: Is it a secured loan?
+EXECUTIVE: Yes. The reviewed FAQ states that the facility is secured by approved financial securities pledged in favour of ICICI Bank.
+
+INTERACTION 084
+CUSTOMER: What are the benefits?
+EXECUTIVE: The FAQ identifies access to liquidity while retaining ownership and potential returns on pledged securities. However, market value can fall and the customer remains responsible for repayment. Retaining the investment does not guarantee a positive return.
+
+INTERACTION 085
+CUSTOMER: Can a customer apply online?
+EXECUTIVE: The FAQ states that eligible LAS products have a digital application process. The available journey depends on the security type and customer eligibility.
+
+INTERACTION 086
+CUSTOMER: Can the funds be used for any purpose?
+EXECUTIVE: The FAQ states that funds may be used for permitted personal or business needs, subject to the Bank's end-use guidelines. Do not describe usage as unrestricted.
+
+INTERACTION 087
+CUSTOMER: How does a pledge work?
+EXECUTIVE: The customer identifies eligible securities and authorises their pledge in favour of the Bank. The Bank determines eligibility and lending value under the approved LTV / margin rules. Securities remain subject to pledge until the facility is repaid and the Bank releases the security. N7. Risks to explain - Market value of pledged securities can fall. - A fall in value may create a margin shortfall. - The customer may need to add collateral or repay part of the borrowing. - If the customer does not meet the required margin / repayment terms, the Bank may enforce its rights under the loan agreement. - Pledged securities may not be freely sold or transferred while the pledge is active.
+
+INTERACTION 088
+CUSTOMER: What is Loan Against Mutual Funds?
+EXECUTIVE: The customer pledges eligible mutual-fund units as collateral to obtain a loan or overdraft without redeeming those units.
+
+INTERACTION 089
+CUSTOMER: What is NAV?
+EXECUTIVE: NAV is the per-unit value of a mutual-fund scheme. It changes with the market value of the scheme's investments and liabilities. A fall in NAV can reduce the value of pledged collateral. O6. Customer risk explanation A loan against mutual funds is not a risk-free way to access cash. If the collateral value falls, the customer may face a margin call or other action under the facility terms. The customer should understand interest cost, LTV, margin maintenance, repayment and enforcement provisions before borrowing.
+
+INTERACTION 090
+CUSTOMER: What is Loan Against Property?
+EXECUTIVE: Loan Against Property is a secured loan in which the customer mortgages eligible residential, commercial or industrial property to the Bank to raise funds for permitted personal or business needs.
+
+INTERACTION 091
+CUSTOMER: What can the loan be used for?
+EXECUTIVE: The FAQ lists: - business expansion; - education expenses; - medical emergencies; - weddings; - travel; - debt consolidation; and - other permitted personal or business requirements.
+
+INTERACTION 092
+CUSTOMER: What property is accepted?
+EXECUTIVE: The reviewed FAQ identifies residential, commercial or industrial properties with clear and marketable title. Property acceptance remains subject to legal, technical, valuation and Bank policy checks.
+
+INTERACTION 093
+CUSTOMER: How is LAP different from a Home Loan?
+EXECUTIVE: A Home Loan is typically used to purchase, construct or improve a home, with the property being financed as security. LAP uses an already-owned eligible property as collateral to raise funds for permitted purposes. Product purpose, valuation, LTV, tenure, pricing and documentation can differ. P6. Key caution The customer risks enforcement against the mortgaged property if the loan is not repaid. Do not minimise this risk or promise that the property cannot be taken. Refer legal, title, co-owner consent and property-valuation questions to authorised specialists.
+
+INTERACTION 094
+CUSTOMER: What is a mutual fund?
+EXECUTIVE: A mutual fund pools money from multiple investors and invests it in a portfolio of equities, debt instruments, gold or other securities. A professional fund manager manages the portfolio according to the scheme's stated objective.
+
+INTERACTION 095
+CUSTOMER: How is a mutual fund set up?
+EXECUTIVE: The reviewed FAQ describes the structure under SEBI regulations: - Sponsor(s): promoters of the fund. - Trustees: oversee the fund and protect investor interests. - Asset Management Company (AMC): manages the scheme and investments. - Custodian: holds the underlying securities.
+
+INTERACTION 096
+CUSTOMER: What is SIP?
+EXECUTIVE: A Systematic Investment Plan is a method of investing a fixed amount at regular intervals, commonly monthly. Units are purchased at the applicable NAV on each instalment date. SIPs encourage discipline and can spread investments across market levels, but they do not guarantee returns or eliminate market risk.
+
+INTERACTION 097
+CUSTOMER: What must a customer understand before investing?
+EXECUTIVE: - Mutual funds are market-linked and returns are not guaranteed. - Past performance does not assure future results. - Scheme objective, risk level, investment horizon and liquidity matter. - Tax treatment can change and depends on the investor's circumstances and current law. - Read the Scheme Information Document (SID), Key Information Memorandum (KIM) and latest factsheet. - Investment suitability must be assessed by an appropriately authorised person; a basic FAQ agent should not recommend a specific scheme as suitable.
+
+INTERACTION 098
+CUSTOMER: What is a Demat Account?
+EXECUTIVE: A Demat Account holds securities such as shares and bonds in electronic form instead of physical certificates. It supports the holding and settlement of securities in the market.
+
+INTERACTION 099
+CUSTOMER: How can a customer open a Demat Account?
+EXECUTIVE: The reviewed FAQ provides an online account-opening route and also describes downloading an individual or corporate account-opening form and submitting it with required documents at an ICICI Bank branch offering Demat services.
+
+INTERACTION 100
+CUSTOMER: Is there an account-opening fee?
+EXECUTIVE: The reviewed FAQ states that there is no fee for opening a Demat Account with ICICI Bank, while nominal service fees may apply as per the Standard Rate Card. Confirm current tariff and account variant before quoting charges.
+
+INTERACTION 101
+CUSTOMER: Can a customer open more than one Demat Account?
+EXECUTIVE: Yes. The FAQ states that a customer may open more than one Demat Account and that there is no restriction on the number of accounts with the same Depository Participant, subject to applicable rules and KYC.
+
+INTERACTION 102
+CUSTOMER: Is there a minimum balance of securities?
+EXECUTIVE: The FAQ states that there is no prescribed minimum requirement to maintain securities in the account.
+
+INTERACTION 103
+CUSTOMER: Is a Demat Account secure?
+EXECUTIVE: The FAQ describes multi-layer authentication, encryption and security protocols and refers to SEBI guidelines. Customers must still protect their credentials and report suspicious activity.
+
+INTERACTION 104
+CUSTOMER: Can NRIs open a Demat Account?
+EXECUTIVE: Yes. The reviewed FAQ states that NRIs can open a Demat Account and invest in Indian markets through the applicable Portfolio Investment Scheme / regulatory framework. The NRI process is distinct and requires the relevant documentation and regulatory checks. R8. Important distinction A Demat Account stores securities. A trading account is used to place buy / sell orders. A bank account is used to move funds. Some customer propositions combine these relationships, but the functions are distinct.
+
+INTERACTION 105
+CUSTOMER: What is NPS?
+EXECUTIVE: The National Pension System is a long-term, market-linked retirement savings framework regulated by the Pension Fund Regulatory and Development Authority (PFRDA). Subscribers contribute during their working life and investments are managed through approved pension-fund managers and asset classes. NPS is not a fixed-return deposit. Returns depend on the selected investment options and market performance, subject to scheme rules.
+
+INTERACTION 106
+CUSTOMER: How is NPS structured?
+EXECUTIVE: The reviewed FAQ describes the ecosystem: - PFRDA: regulator. - NPS Trust: oversees / safeguards subscriber assets under the framework. - Central Recordkeeping Agency (CRA): maintains subscriber records, PRAN and transaction records. - Point of Presence (POP): institutions such as banks that facilitate account opening and servicing. - Pension Fund Managers (PFMs): manage investments across permitted asset classes.
+
+INTERACTION 107
+CUSTOMER: What is PRAN?
+EXECUTIVE: PRAN means Permanent Retirement Account Number. It is a unique 12-digit number issued when the NPS account is activated. It remains the subscriber's identifier when they change employer, city or employment sector.
+
+INTERACTION 108
+CUSTOMER: How does NPS help retirement planning?
+EXECUTIVE: Regular contributions can accumulate over time and participate in market returns and compounding. At exit / retirement, the subscriber receives benefits under the then-applicable withdrawal and annuity rules. The combination of lump-sum withdrawal and annuity is governed by PFRDA regulations and current NPS rules. S5. Customer-service guidance - Explain that investment returns are market-linked, not guaranteed. - Do not quote tax benefits without checking the current tax regime, section and eligibility. - Do not promise a particular pension amount. - Direct PRAN, contribution, nominee, scheme preference, withdrawal and annuity queries to the appropriate NPS / CRA / POP process. - Withdrawal and exit rules can change; use current PFRDA regulations and official NPS guidance.
+
+INTERACTION 109
+CUSTOMER: What is PPF?
+EXECUTIVE: The Public Provident Fund is a Government-backed long-term small-savings scheme with a prescribed tenure, contribution rules, interest notification and withdrawal / extension conditions. It is not the same as a regular savings account or mutual fund.
+
+INTERACTION 110
+CUSTOMER: How soon can a customer view PPF details online?
+EXECUTIVE: The reviewed FAQ states that PPF account details can be viewed online 24 hours after account opening.
+
+INTERACTION 111
+CUSTOMER: How can the customer obtain a passbook?
+EXECUTIVE: The FAQ directs customers to visit an ICICI Bank branch to obtain a PPF passbook.
+
+INTERACTION 112
+CUSTOMER: Can PPF transactions be viewed online?
+EXECUTIVE: Yes. The FAQ states that mini and detailed statements can be checked through Net Banking and the iMobile app.
+
+INTERACTION 113
+CUSTOMER: What is the minimum annual deposit?
+EXECUTIVE: The reviewed FAQ states a minimum deposit of Rs. 500 per financial year to keep the account active.
+
+INTERACTION 114
+CUSTOMER: Can money be withdrawn before maturity?
+EXECUTIVE: The FAQ states that partial withdrawal is permitted after five complete financial years, subject to prescribed limits. Full withdrawal is available after the 15-year maturity period, subject to scheme rules.
+
+INTERACTION 115
+CUSTOMER: What if the minimum deposit is missed?
+EXECUTIVE: The reviewed FAQ states that the account becomes inactive if the minimum annual deposit is not made. It describes reactivation through a Rs. 50 penalty and deposit of the pending minimum amount for each missed year. Confirm the current scheme rules before quoting.
+
+INTERACTION 116
+CUSTOMER: What is the minimum opening deposit?
+EXECUTIVE: The reviewed FAQ states Rs. 500.
+
+INTERACTION 117
+CUSTOMER: What is the maximum annual deposit?
+EXECUTIVE: The reviewed FAQ states Rs. 1,50,000 per financial year, in multiples of Rs. 50. Confirm current government scheme limits before advising.
+
+INTERACTION 118
+CUSTOMER: Can the account be extended after 15 years?
+EXECUTIVE: Yes. The reviewed FAQ states that the account can be extended in five-year blocks and refers to submitting Form H at an ICICI Bank branch within one year of maturity. Confirm the current form, deadline and extension option before advising. T11. PPF safety and tax caution PPF is a government small-savings scheme with specific statutory / scheme rules. Interest rates are notified by the Government and may change. Tax treatment depends on current law and the taxpayer's circumstances. Do not quote an old interest rate or provide individual tax advice.
+
+INTERACTION 119
+CUSTOMER: What is a Senior Citizen Savings Account?
+EXECUTIVE: The reviewed FAQ describes an ICICI Bank Savings Account designed for Indian residents above 60 years, with additional service features such as priority assistance and doorstep banking, subject to product terms.
+
+INTERACTION 120
+CUSTOMER: Who is eligible?
+EXECUTIVE: The reviewed FAQ states that Indian residents aged 60 years and above are eligible, subject to KYC and Bank requirements.
+
+INTERACTION 121
+CUSTOMER: Can it be opened jointly?
+EXECUTIVE: Yes. The FAQ states that a senior citizen may open the account jointly with a family member, such as a spouse or adult child, subject to Bank terms and KYC guidelines.
+
+INTERACTION 122
+CUSTOMER: Is online opening available?
+EXECUTIVE: The FAQ states that the account can be initiated online through the Bank's digital account-opening process, subject to eligibility and document verification.
+
+INTERACTION 123
+CUSTOMER: What interest rate applies?
+EXECUTIVE: The reviewed FAQ states that the interest rate is the same as the Bank's Savings Account rates, calculated daily and credited quarterly. Always check the latest rate table. U6. Service considerations Senior customers may need assistance with digital access, doorstep services, nomination, joint operation and accessibility. Authenticate the customer and respect the account mandate. Do not disclose information to a family member solely because they accompany the customer.
+
+INTERACTION 124
+CUSTOMER: What is Life Insurance?
+EXECUTIVE: Life insurance is a contract under which an insurer provides a defined benefit to the nominee / beneficiary on the insured person's death during the policy term, subject to policy terms. Some policies also provide maturity benefits.
+
+INTERACTION 125
+CUSTOMER: What are the types of Life Insurance?
+EXECUTIVE: The reviewed FAQ broadly identifies: - Term Insurance: primarily life cover; typically no maturity benefit in a pure term plan. - Whole Life Insurance: cover extending for a specified whole-life period, subject to product terms. - Endowment Plans: life cover with a savings / maturity component. - ULIPs: combine life cover with market-linked investment. - Retirement / Pension Plans: designed to build a retirement corpus or provide retirement payouts.
+
+INTERACTION 126
+CUSTOMER: Why buy Life Insurance?
+EXECUTIVE: The FAQ identifies: - financial protection for family; - support for outstanding liabilities such as a home loan; - income replacement; and - long-term accumulation in investment-linked products.
+
+INTERACTION 127
+CUSTOMER: When should a customer consider term insurance?
+EXECUTIVE: The FAQ notes that buying earlier may result in lower premiums, subject to health, age, underwriting and policy terms. A customer should assess dependants, liabilities, income replacement needs and affordability. V5. Bank and insurer roles Where insurance is distributed through a bank, distinguish the bank's distribution / corporate-agent role from the insurer's underwriting and claims role. The insurer's policy wording controls coverage, exclusions, premium, claim eligibility and settlement. V6. Customer questions to handle carefully - Is a claim guaranteed? No. Claims are assessed under policy terms, disclosures, exclusions and documentation. - Can a policy be surrendered? It depends on policy type, lock-in / surrender rules and applicable charges. - Is a ULIP a deposit? No. It is market-linked and has insurance and investment components. - Can a policy be cancelled? Free-look and cancellation rights depend on product type, sale channel and current regulations. - Is a bank account automatically insured? No. Any cover attached to a banking relationship must be confirmed by the exact account / card / policy terms. Do not recommend a specific insurance policy as suitable unless authorised and trained to perform the required needs analysis and disclosure.
+
+INTERACTION 128
+CUSTOMER: What is Car Insurance?
+EXECUTIVE: Car insurance provides financial protection against specified losses arising from accidents, theft, fire, natural calamities and third-party liability, subject to policy wording. The ICICI Bank page describes digital purchase journeys and insurance products offered through insurance partners. Confirm the actual insurer and policy schedule for the customer's policy.
+
+INTERACTION 129
+CUSTOMER: What types of car insurance are available?
+EXECUTIVE: The reviewed FAQ lists: - Comprehensive Car Insurance; - Standalone Own Damage cover; - Third-Party Liability cover; and - long-term motor insurance, subject to applicable regulations.
+
+INTERACTION 130
+CUSTOMER: What does Comprehensive Car Insurance cover?
+EXECUTIVE: The reviewed FAQ describes cover for accidental damage, theft, riots, floods, fire, natural disasters and third-party liability, with Personal Accident cover for the owner-driver as specified. Optional add-ons may enhance coverage.
+
+INTERACTION 131
+CUSTOMER: What is not covered?
+EXECUTIVE: The FAQ lists standard exclusions such as: - mechanical / electrical breakdown; - normal wear and tear; - depreciation, unless covered through an add-on; - driving without a valid licence; - intoxicated driving; and - war-related damage. The policy wording contains the controlling exclusions and conditions.
+
+INTERACTION 132
+CUSTOMER: What determines the premium?
+EXECUTIVE: The reviewed FAQ lists: - engine capacity; - vehicle age; - RTO location; - vehicle model; - IDV; - add-ons; and - claim history.
+
+INTERACTION 133
+CUSTOMER: What is a deductible?
+EXECUTIVE: A deductible is the amount the policyholder must bear for an admissible claim, as stated in the policy. The reviewed FAQ gives compulsory deductible examples of Rs. 1,000 or Rs. 2,000 depending on engine capacity. Check the current policy and vehicle category before quoting.
+
+INTERACTION 134
+CUSTOMER: What is a voluntary deductible?
+EXECUTIVE: An optional additional amount the customer agrees to bear in a claim, potentially reducing premium. The trade-off is that the customer pays more out of pocket when a claim occurs. W8. Customer claim queries - Accident: ensure immediate safety and emergency assistance first; follow insurer notification and claim process. - Theft: report to police and insurer promptly and follow documentation requirements. - Cashless repair: depends on network garage, admissibility and insurer approval. - No-claim bonus: depends on policy continuity and claim history; check policy terms. - Add-on cover: confirm whether the add-on is included in the customer's policy schedule. - Third-party claim: refer to the insurer's claims team and prescribed legal process. Do not decide whether a claim is payable based only on an FAQ summary. The insurer adjudicates claims under the policy.
+
+INTERACTION 135
+CUSTOMER: What is ICICI Bank Travel Insurance?
+EXECUTIVE: The reviewed FAQ describes an international travel-insurance solution underwritten by ICICI Lombard General Insurance. It may protect against covered events such as medical emergencies, trip delay or cancellation, passport loss, baggage loss and personal accidents, subject to policy terms.
+
+INTERACTION 136
+CUSTOMER: Why is travel insurance useful even for a healthy traveller?
+EXECUTIVE: Unexpected illness, hospitalisation, medical evacuation, flight delay, missed connection, baggage loss or passport loss can create significant cost and disruption. Travel insurance may provide specified assistance and reimbursement, subject to coverage limits and exclusions.
+
+INTERACTION 137
+CUSTOMER: Does the highlighted policy cover domestic trips?
+EXECUTIVE: The reviewed FAQ states that the Voyager / International Travel Insurance product highlighted on the page is primarily intended for international travel. Separate domestic travel covers may exist. Confirm the exact product before answering.
+
+INTERACTION 138
+CUSTOMER: Who underwrites the policy?
+EXECUTIVE: The reviewed FAQ states that ICICI Lombard General Insurance Company Limited underwrites the travel insurance sold through ICICI Bank. ICICI Bank acts as a corporate agent; the insurer is responsible for underwriting and claims decisions. X5. Common customer questions - Medical emergency abroad: contact the insurer's assistance provider using the policy certificate / emergency number; preserve bills and medical records. - Pre-existing conditions: coverage depends on explicit policy wording and disclosure requirements; never assume they are covered. - Trip cancellation: only specified covered reasons may qualify; read exclusions and evidence requirements. - Baggage delay / loss: follow airline reporting procedures and insurer notification timelines. - Passport loss: report to local authorities / Indian mission as appropriate and follow insurer requirements. - Visa refusal: do not assume reimbursement; check the policy's covered-event list. - Adventure sports: coverage depends on activity and exclusions. - Claim status: use the insurer's claim reference and authorised claims channel. X6. Customer communication Explain that a policy is a contract, not a blanket guarantee against every travel inconvenience. Coverage limits, sub-limits, deductibles, exclusions, waiting periods and notification deadlines matter.
+
+INTERACTION 139
+CUSTOMER: What is Campus Power?
+EXECUTIVE: Campus Power is an ICICI Bank digital proposition / portal that brings together financial and value-added solutions relevant to students, parents, educational institutions and campus-related needs. The FAQ page acts as a directory of product categories and links rather than a single product contract.
+
+INTERACTION 140
+CUSTOMER: What categories are represented on the FAQ page?
+EXECUTIVE: The reviewed page groups links under: Financial Solutions - Bank Account: Savings Account, MINE Savings Account, Salary Account and other account propositions. - Foreign Exchange: Money2World, outward wire remittances, Forex Prepaid Card, Money2India and inward wire remittances. - Payments: iMobile, QR Code / UPI, Pay to Contact, Pockets and FASTag. - Cards: Amazon Pay, Credit Cards, Debit Cards, Corporate Credit Card, Purchase Card, Business Cards and PayDirect Card. - Loans: Education Loan, Personal Loan, Auto Loan, Two-Wheeler Loan, Home Loan, Loan Against Property, Overdraft against FD and Bank Guarantee. - Insurance: Health Insurance, Travel Insurance, Group Health Insurance, Employer-Employee Insurance, Keyman Insurance and Fire / Property Insurance. - Investment: iWish, FD Xtra, ICICI Direct, Mutual Funds, PPF, Sukanya Samriddhi and NPS. - Payments and Collection Solutions: EazyPay, Corporate Internet Banking and Pay2Corp. - Remittance: Trade Remittances. The page also lists a Value Added Services section. The precise services and availability should be checked on the live Campus Power page.
+
+INTERACTION 141
+CUSTOMER: How should an agent handle a Campus Power query?
+EXECUTIVE: First identify whether the customer is asking about: - a student / parent proposition; - a bank account or card; - an education loan; - foreign exchange or remittance; - an investment / government scheme; - insurance; or - a non-financial campus service. Campus Power is an entry point / proposition directory. The detailed product terms of the linked product govern. Route the query to the relevant product section of this knowledge base and then to the appropriate official product page. Y4. Important distinction Do not imply that every product shown on Campus Power is automatically bundled, free, available to every student or guaranteed by a university. Each product has separate eligibility, fees, documentation and terms.
+
+======================================================================
+END-OF-INTERACTION PRACTICE
+======================================================================
+CUSTOMER: Thank you. That answers my question.
+EXECUTIVE: You are most welcome. Is there anything else I can assist you with today? Thank you for contacting ICICI Bank. Have a pleasant day.
+
+REMINDER FOR TRAINERS AND NEW JOINEES
+The transcript contains probable spoken responses based on the question-and-answer and contextual material available in the accompanying knowledge-base draft. It does not certify that every expandable FAQ on the live ICICI Bank website has been extracted. Before classroom use or deployment in an AI assistant, reconcile each question and answer with the fully expanded current official FAQ pages and the Bank’s internal approved documentation. Update all dynamic items—rates, fees, limits, eligibility, service timings, documentation and turnaround times—before use.
+
+SOURCE BASIS
+Accompanying document: ICICI_Bank_Personal_Banking_Knowledge_Base.txt (prepared 2 December 2026). The source register and original FAQ URLs are contained in that document.
+
+END OF TRAINING TRANSCRIPT

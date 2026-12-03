@@ -1,0 +1,1911 @@
+ICICI BANK — CUSTOMER INTENT LIBRARY
+Personal Banking | New-Joiner Training | AI Agent Intent Recognition
+
+VERSION: 1.0
+PREPARED: 2 December 2026
+STATUS: Training draft — requires review by ICICI Bank product, operations, risk and compliance owners.
+
+========================================================================
+1. PURPOSE AND HOW TO USE THIS LIBRARY
+========================================================================
+
+This library converts the personal-banking FAQ topics supplied by the requester into a structured intent catalogue. It is designed to help:
+- A customer-facing AI agent recognise what a customer is trying to achieve.
+- New customer-service executives understand the question behind the words.
+- A retrieval system map varied customer expressions to the correct knowledge-base topic.
+- An orchestration layer decide whether to answer, ask a clarifying question, authenticate, initiate an approved service journey or escalate.
+
+This is an intent-recognition and routing asset. It is not a product policy, tariff, legal interpretation, credit decision or approved customer communication script.
+
+Recommended retrieval sequence:
+1. Identify the primary product.
+2. Match the customer's wording to an intent ID.
+3. Identify required entities / slots (for example, card type, transaction date, loan type or account variant).
+4. Check whether the query is general or account-specific.
+5. Retrieve the corresponding current knowledge-base answer.
+6. Authenticate before accessing or disclosing non-public customer information.
+7. Answer in plain language, state relevant conditions, and provide the official next step.
+8. Escalate sensitive, disputed, suspicious or decision-dependent cases.
+
+Intent matching rule:
+- Match meaning, not just keywords.
+- One utterance may contain more than one intent. Split it into multiple linked intents where appropriate.
+- If the customer’s product or problem is unclear, ask one focused clarifying question.
+- Do not infer account status, eligibility, approval, balance, transaction outcome or policy coverage from the wording alone.
+- Treat urgency, fraud, unauthorised transactions, lost cards and account takeover as high-priority signals even when the customer’s main intent appears to be a routine FAQ.
+
+========================================================================
+2. GLOBAL CONVERSATION AND SAFETY INTENTS
+========================================================================
+
+GLOBAL-001 | Greeting / start conversation
+Customer expressions:
+- Hi.
+- Hello, good morning.
+- I need some help with my bank account.
+- Can you help me with something?
+- I want to speak to customer service.
+Need: Start a service interaction and identify the query.
+Collect: Preferred language if supported; broad product / issue.
+Action: Greet the customer, introduce the service channel, invite the query.
+Priority: Normal.
+
+GLOBAL-002 | Identify product / clarify ambiguous query
+Customer expressions:
+- I have a problem with my card.
+- My account is not working.
+- I need help with a loan.
+- I want to know about your investment products.
+Need: Identify which product and what task the customer has in mind.
+Clarify: Savings / salary / credit / debit / prepaid / forex card; loan type; investment or insurance product.
+Action: Ask one concise clarifying question before retrieving an answer.
+Priority: Normal.
+
+GLOBAL-003 | Request for human executive
+Customer expressions:
+- I want to talk to a person.
+- Connect me to an executive.
+- I don't want to speak to a bot.
+- Please transfer this call to customer care.
+Need: Human assistance.
+Action: Use the supported handoff route; pass a concise summary and collected context where permitted.
+Priority: Normal; increase if distress, complaint or risk is present.
+
+GLOBAL-004 | Complaint / dissatisfaction
+Customer expressions:
+- I am unhappy with the service.
+- Nobody has resolved my issue.
+- I have complained several times.
+- I want to register a complaint.
+Need: Register, track or escalate a grievance.
+Collect: Product, issue, dates, prior complaint reference, desired resolution.
+Action: Follow the Bank's current complaint-management process and provide a valid reference where generated.
+Priority: High.
+
+GLOBAL-005 | Authentication / identity verification
+Customer expressions:
+- What details do you need to verify me?
+- How can I prove that this account is mine?
+- Why do I need verification?
+Need: Complete secure authentication.
+Action: Use only the Bank-approved authentication flow.
+Never ask for: OTP, PIN, CVV, password, full card credentials or remote-access permission.
+Priority: Mandatory gate for account-specific servicing.
+
+GLOBAL-006 | Suspicious call, message, link or phishing
+Customer expressions:
+- I got a message asking for my OTP.
+- Someone claiming to be from the Bank asked me to install an app.
+- Is this link genuine?
+- I think I have been scammed.
+Need: Assess possible social engineering or fraud.
+Action: Advise the customer not to share credentials or click unknown links; follow the Bank's current fraud-reporting process.
+Priority: Urgent / security escalation.
+
+GLOBAL-007 | Unauthorised transaction / suspected account compromise
+Customer expressions:
+- Money was debited and I did not make the payment.
+- There is a transaction I don't recognise.
+- Someone has accessed my account.
+- My card details may have been stolen.
+Need: Protect funds and report a potentially fraudulent event.
+Collect through approved workflow: channel, date/time, amount, reference and affected instrument.
+Action: Initiate urgent blocking / reporting / dispute process as applicable. Do not delay protective action.
+Priority: Critical.
+
+GLOBAL-008 | Fees, charges, limits or current rates
+Customer expressions:
+- What are the charges?
+- Is this service free?
+- What is the transaction limit?
+- What interest rate are you offering now?
+Need: Obtain a current commercial term.
+Action: Retrieve the current product-specific Schedule of Charges, rate card, limit or circular. Do not quote remembered or historic values.
+Priority: Normal; accuracy-sensitive.
+
+GLOBAL-009 | Application / request status
+Customer expressions:
+- What is the status of my application?
+- Has my request been processed?
+- When will I receive an update?
+Need: Track an application or service request.
+Collect: Product, application / request reference and relevant date.
+Action: Authenticate and use the approved tracking system. Do not invent a status or turnaround time.
+Priority: Normal.
+
+GLOBAL-010 | Closing / end interaction
+Customer expressions:
+- That's all, thank you.
+- No, nothing else.
+- Okay, understood.
+Need: End the interaction courteously.
+Action: Ask whether any further help is needed, summarise any next step and close politely.
+Priority: Normal.
+
+========================================================================
+3. NET BANKING / DIGITAL BANKING
+========================================================================
+
+DIG-001 | Understand Net Banking
+Customer expressions:
+- What is Net Banking?
+- What can I do through internet banking?
+- What services are available online?
+- Can I manage my account without visiting a branch?
+Need: Understand digital banking capabilities.
+Slots: Product relationship; service required.
+Action: Explain eligible digital services such as balance / statement viewing, transfers, bill payments and service requests, subject to access and eligibility.
+
+DIG-002 | Login / unable to sign in
+Customer expressions:
+- I cannot log in to Net Banking.
+- My internet banking is not opening.
+- It says invalid user ID.
+- I keep getting a login error.
+Need: Restore access or diagnose a login issue.
+Slots: Error message; device / browser; whether credentials may be compromised.
+Action: Troubleshoot safely; direct to official website / app and approved support.
+Escalate: Suspected compromise or repeated unexplained access failure.
+
+DIG-003 | Generate / reset Net Banking password
+Customer expressions:
+- How do I create my Net Banking password?
+- I forgot my internet banking password.
+- I am unable to generate the unique number.
+- The password reset process is not working.
+Need: Generate or reset credentials.
+Slots: User ID; registered mobile number confirmation; product relationship.
+Action: Direct to official product-specific reset flow. Never collect OTP or password.
+Note: The supplied FAQ says the unique-number issue may relate to User ID or registered mobile mismatch; its stated Customer Care hours must be rechecked before quoting.
+
+DIG-004 | Password generation for credit card, loan or demat relationship
+Customer expressions:
+- I have a credit card but cannot generate Net Banking password.
+- Can I create a password for my loan account?
+- I only have a Demat account. How do I log in?
+Need: Access a non-savings product relationship.
+Action: Explain that the reviewed FAQ describes the relevant online password-generation facility as available only to Savings Account holders; direct the customer to the appropriate product-specific Customer Care route. Verify current process.
+
+DIG-005 | Transaction pending / failed in digital banking
+Customer expressions:
+- My transfer is pending.
+- Money has been debited but the beneficiary has not received it.
+- The payment failed but my balance reduced.
+- Should I try the transfer again?
+Need: Determine transaction status and avoid duplicate payment.
+Slots: Transaction date/time, amount, channel, reference, beneficiary bank where relevant.
+Action: Check status through authenticated workflow; do not advise repeating a debit transaction before status verification.
+Escalate: Unresolved transaction, dispute or applicable service timeline exceeded.
+
+DIG-006 | Digital banking safety
+Customer expressions:
+- Is Net Banking safe?
+- How do I protect my account online?
+- Can I use banking on public Wi-Fi?
+Need: Understand security practices.
+Action: Explain official-channel use, secure devices, logout, updated contact details and never sharing credentials.
+
+DIG-007 | Digital banking service availability / access
+Customer expressions:
+- Why is a feature not showing?
+- I cannot see the transfer option.
+- Is this service available for my account?
+Need: Determine eligibility or channel availability.
+Slots: Service, account type, app / website channel, error.
+Action: Verify current channel functionality, account eligibility and restrictions.
+
+========================================================================
+4. SAVINGS ACCOUNT
+========================================================================
+
+SAV-001 | Open / understand a Savings Account
+Customer expressions:
+- What is a Savings Account?
+- I want to open a savings account.
+- What are the benefits of keeping money in a savings account?
+- Which savings account should I choose?
+Need: Product understanding or account opening.
+Slots: Resident / NRI status where relevant; customer segment; preferred channel; account variant.
+Action: Explain account purpose, access channels, interest and variant-specific terms. For recommendations, use approved suitability and eligibility guidance.
+
+SAV-002 | Minimum balance / MAB requirement
+Customer expressions:
+- What is the minimum balance?
+- How much should I keep in my account?
+- Is there a monthly average balance requirement?
+- Will I be charged if my balance is low?
+Need: Understand balance-maintenance obligation.
+Slots: Exact account variant; branch location classification; opening date; programme eligibility.
+Action: Explain MAB versus a daily minimum; retrieve current variant-specific requirement and charges. Never assume one figure applies to all accounts.
+
+SAV-003 | Interest rate / interest calculation
+Customer expressions:
+- How much interest will I earn?
+- How is savings interest calculated?
+- When is interest credited?
+- Is interest calculated daily?
+Need: Understand deposit interest.
+Slots: Account variant; balance slab; relevant period.
+Action: Explain the calculation basis and credit frequency using current official rate information. Do not quote stale rates.
+
+SAV-004 | Savings Account benefits and facilities
+Customer expressions:
+- What facilities come with the account?
+- Do I get a debit card?
+- Can I use UPI and mobile banking?
+- Are there any offers?
+Need: Understand account features.
+Action: Explain eligible debit-card, ATM, cheque, UPI, Net Banking, iMobile and offer features; note variant-specific conditions.
+
+SAV-005 | Multiple Savings Accounts
+Customer expressions:
+- Can I have two savings accounts?
+- Am I allowed to open another account?
+- Can I keep separate accounts for different purposes?
+Need: Confirm whether multiple accounts are permitted.
+Action: Explain that the reviewed FAQ permits more than one account subject to applicable compliance and balance requirements; verify current policy.
+
+SAV-006 | Minor Savings Account
+Customer expressions:
+- Can I open an account for my child?
+- Can a minor operate an account?
+- Does the parent have to operate the account?
+Need: Understand minor-account options.
+Slots: Minor's age; guardian relationship; proposed operating mode; product variant.
+Action: Explain guardian-operated and eligible self-operated options only as permitted by current product rules and documentation.
+
+SAV-007 | Basic Savings Bank Deposit Account (BSBDA)
+Customer expressions:
+- What is a zero-balance account?
+- Do you have a basic savings account with no minimum balance?
+- What is a BSBDA?
+Need: Understand basic financial-inclusion deposit account.
+Action: Explain no-minimum-balance nature and essential facilities; clarify transaction / service limits and current terms.
+
+SAV-008 | Joint account / operating mandate
+Customer expressions:
+- Can I open a joint savings account?
+- What does either or survivor mean?
+- Can either account holder withdraw money?
+Need: Understand joint ownership and operation.
+Slots: Account holders; operating mandate; specific service requested.
+Action: Explain mandate-dependent operations. Authenticate and verify authority before account-specific disclosure or action.
+
+SAV-009 | Non-maintenance charge
+Customer expressions:
+- Why was I charged for low balance?
+- What is the penalty for not maintaining MAB?
+- Can you reverse the minimum balance charge?
+Need: Understand or dispute a charge.
+Slots: Account variant; charge date; amount; statement reference.
+Action: Verify tariff, calculation and eligibility; raise a charge dispute / waiver request only through approved process.
+
+SAV-010 | Statement / account history
+Customer expressions:
+- How do I download my statement?
+- I need a bank statement for six months.
+- Can I get an account statement by email?
+Need: Obtain transaction history or statement.
+Slots: Date range; format; channel; authenticated delivery preference.
+Action: Direct to official authenticated channel or branch process. Do not send statements to an unverified address.
+
+SAV-011 | Update personal details
+Customer expressions:
+- How do I change my mobile number?
+- I want to update my email address.
+- How can I change my residential address?
+Need: Update customer profile.
+Slots: Detail to update; authentication status; supporting documents if required.
+Action: Explain current approved update process; some changes may require additional verification or branch documentation.
+
+========================================================================
+5. SALARY ACCOUNT
+========================================================================
+
+SAL-001 | Understand / open Salary Account
+Customer expressions:
+- What is a salary account?
+- How is a salary account different from a savings account?
+- My company has a salary tie-up. How do I open the account?
+Need: Understand employer-linked account.
+Slots: Employer; payroll arrangement; account variant.
+Action: Explain salary-credit relationship and variant-dependent benefits and eligibility.
+
+SAL-002 | Debit card with Salary Account
+Customer expressions:
+- Do I get a debit card with my salary account?
+- Is the salary account ATM card free?
+- Why was I charged for my salary debit card?
+Need: Understand card issuance and fees.
+Slots: Salary account variant; charge type; card event.
+Action: Reviewed FAQ says a debit card is provided and may be complimentary except for Regular Salary Account; verify current variant and tariff.
+
+SAL-003 | Cheque book
+Customer expressions:
+- Does my salary account come with a cheque book?
+- How do I request a cheque book?
+Need: Obtain cheque book.
+Action: Explain availability and direct to current authenticated request channel; verify eligibility and delivery rules.
+
+SAL-004 | Salary account insurance benefits
+Customer expressions:
+- Does my salary account provide insurance?
+- Am I covered for accidental death?
+- Is there air accident insurance?
+- How much insurance cover do I get?
+Need: Understand possible insurance benefits.
+Slots: Exact salary variant; salary-credit condition; policy / coverage query.
+Action: Explain that benefits vary by variant and policy conditions. Never guarantee coverage or claim acceptance. Refer to current policy wording / claims route.
+
+SAL-005 | Relationship Manager assignment
+Customer expressions:
+- Do I have a Relationship Manager?
+- Who is my RM?
+- Why have I not been assigned an RM?
+Need: Identify relationship support eligibility.
+Slots: Account variant; authenticated customer identity.
+Action: Verify whether RM assignment is included in the account programme and use approved contact details.
+
+SAL-006 | Change employer / continue account after job change
+Customer expressions:
+- I have changed jobs. Can I keep this account?
+- How do I convert my savings account to salary account?
+- How do I update my new employer?
+Need: Continue or update salary relationship.
+Slots: New employer; salary credit status; account variant.
+Action: Explain that the reviewed FAQ permits continued use and describes updating employer details through iMobile / account services; verify current in-app steps.
+
+SAL-007 | Salary not credited / salary credits stopped
+Customer expressions:
+- My salary has not come into my account.
+- My company says it has transferred salary.
+- I left my job. Will my salary account change?
+Need: Trace salary credit or understand account treatment after credits stop.
+Slots: Employer payroll date; expected amount; transfer reference if available; last salary credit.
+Action: Check whether the Bank received the credit; if not, direct to employer payroll. For account conversion / charges, verify current rules; do not invent a period.
+
+========================================================================
+6. CREDIT CARD
+========================================================================
+
+CC-001 | Understand Credit Card
+Customer expressions:
+- What is a credit card?
+- How does a credit card work?
+- Is it different from a debit card?
+Need: Understand revolving credit and repayment.
+Action: Explain approved credit limit, purchases, statement and repayment; clarify that unpaid balances can attract interest and charges.
+
+CC-002 | Card benefits / rewards / offers
+Customer expressions:
+- What benefits do I get?
+- How do reward points work?
+- Which offers are available on my card?
+- Do I get cashback or lounge access?
+Need: Understand card-specific benefits.
+Slots: Card variant; merchant / offer; transaction category.
+Action: Retrieve current card-specific reward, cashback, lounge, EMI and offer terms; explain caps, exclusions and expiry.
+
+CC-003 | Card validity / expiry
+Customer expressions:
+- How long is my credit card valid?
+- When does my card expire?
+- Will I get a replacement before expiry?
+Need: Understand card validity and renewal.
+Action: Use expiry date shown on the card / official channel; do not generalise maximum validity to an individual card.
+
+CC-004 | Interest-free credit period / billing cycle
+Customer expressions:
+- How many days of interest-free credit do I get?
+- When should I purchase to get maximum credit period?
+- Why is my interest-free period shorter?
+Need: Understand billing-cycle timing.
+Slots: Statement date; purchase date; payment status.
+Action: Explain that available period depends on purchase date relative to statement cycle; verify the customer's billing cycle.
+
+CC-005 | Types of Credit Cards
+Customer expressions:
+- What credit cards do you offer?
+- Do you have a travel card or fuel card?
+- Which card is best for shopping?
+Need: Explore card categories.
+Slots: Spending pattern; travel / fuel / shopping preference; eligibility.
+Action: Retrieve current catalogue and compare product features and fees neutrally; do not promise approval.
+
+CC-006 | Credit Card application eligibility
+Customer expressions:
+- Am I eligible for a credit card?
+- What income do I need?
+- Can a student or retired person apply?
+- Can an NRI apply?
+Need: Understand eligibility.
+Slots: Customer segment; income type; residence status; existing relationship.
+Action: Explain broad published criteria and route to official eligibility check. Final decision rests with Bank assessment.
+
+CC-007 | Application rejection
+Customer expressions:
+- Why was my credit card rejected?
+- My application was declined. What can I do?
+- Is my CIBIL score the reason?
+Need: Understand decline and next steps.
+Slots: Application reference; communication received; broad documentation / eligibility concern.
+Action: Explain possible broad factors without claiming to know undisclosed internal scoring. Do not guarantee reconsideration.
+
+CC-008 | Credit score / no credit history
+Customer expressions:
+- Does CIBIL score matter?
+- I have never taken a loan. Can I get a card?
+- I don't have a credit score.
+Need: Understand credit history impact.
+Action: Explain that credit history may influence assessment; a secured card may be an option if currently offered and eligibility is met. No guaranteed approval.
+
+CC-009 | PAN / KYC documents
+Customer expressions:
+- Is PAN mandatory for a credit card?
+- What documents do I need?
+- Can I apply without PAN?
+Need: Understand documentation.
+Action: Refer to current regulatory and Bank KYC requirements. The reviewed FAQ states PAN is mandatory for issuance; verify current requirements and exceptions, if any.
+
+CC-010 | Track Credit Card application
+Customer expressions:
+- How do I track my credit card application?
+- Has my card been approved?
+- Where can I see my application status?
+Need: Track application.
+Slots: Application number / registered mobile.
+Action: Direct to current Track My Application journey on official website / iMobile; authenticate as required.
+
+CC-011 | Existing loan and new Credit Card application
+Customer expressions:
+- Can I get a credit card if I already have a personal loan?
+- Will an existing home loan affect my card application?
+Need: Understand impact of existing liabilities.
+Action: Explain that an existing loan does not automatically disqualify a customer; overall profile, repayment, income and obligations are assessed.
+
+CC-012 | Statement / total amount due / minimum amount due
+Customer expressions:
+- What is total amount due?
+- What does minimum amount due mean?
+- Do I need to pay the whole bill?
+- Why is interest charged when I paid the minimum?
+Need: Understand statement and repayment obligations.
+Action: Explain statement terms and consequences of paying only minimum; retrieve account-specific amounts only after authentication.
+
+CC-013 | Credit limit / available limit
+Customer expressions:
+- What is my credit limit?
+- How much can I still spend?
+- Can you increase my limit?
+Need: Understand available spending capacity or request review.
+Slots: Card variant; requested limit; application / income details if relevant.
+Action: Explain limit versus available limit; route limit increase through approved eligibility process. No guarantee.
+
+CC-014 | Cash advance / EMI conversion
+Customer expressions:
+- Can I withdraw cash using my credit card?
+- Can I convert my purchase into EMI?
+- What are the charges for EMI?
+Need: Understand optional card facilities.
+Action: Explain that cash advance and EMI may attract interest, fees and eligibility conditions; retrieve current terms before quoting.
+
+CC-015 | Dispute / incorrect Credit Card transaction
+Customer expressions:
+- I don't recognise a transaction on my card.
+- The merchant charged me twice.
+- I cancelled the order but the amount is still billed.
+Need: Investigate a disputed transaction.
+Slots: Transaction date, amount, merchant, reference, prior merchant contact.
+Action: Initiate official dispute process; protect card if compromise is suspected.
+Priority: High.
+
+CC-016 | Lost / stolen / blocked / retained Credit Card
+Customer expressions:
+- I lost my credit card.
+- My card has been stolen.
+- My card is blocked.
+- The ATM retained my card.
+Need: Secure card and restore access.
+Action: For lost / stolen / suspected compromise, prioritise immediate block through official channel; then replacement / unblock only after approved checks.
+Priority: Urgent if lost, stolen or compromised.
+
+========================================================================
+7. DEBIT CARD
+========================================================================
+
+DC-001 | Understand Debit Card
+Customer expressions:
+- What is a debit card?
+- What can I do with my ATM card?
+- Is a debit card linked to my savings account?
+Need: Understand linked-account payment instrument.
+Action: Explain ATM, POS and eligible online / international use, subject to card controls and balance.
+
+DC-002 | Debit Card benefits / contactless
+Customer expressions:
+- Can I tap my card to pay?
+- What is Tap and Pay?
+- Does my debit card support contactless payments?
+Need: Understand contactless and card features.
+Action: Check card variant, terminal support, limits and security controls.
+
+DC-003 | Debit Card not working / declined
+Customer expressions:
+- My debit card is not working.
+- My ATM transaction was declined.
+- The POS machine says transaction failed.
+- My online debit card payment is being rejected.
+Need: Diagnose channel-specific failure.
+Slots: ATM / POS / online / contactless / international; error; date; amount.
+Action: Check activation, expiry, controls, limits and account status through approved systems.
+Escalate: Repeated unexplained declines or suspected compromise.
+
+DC-004 | Lost / stolen Debit Card
+Customer expressions:
+- I lost my ATM card.
+- Someone stole my debit card.
+- I want to block my card immediately.
+Need: Prevent unauthorised use.
+Action: Direct to official immediate card-blocking process; then replacement and transaction dispute if necessary.
+Priority: Urgent.
+
+DC-005 | International usage
+Customer expressions:
+- Can I use my debit card abroad?
+- Why was my international transaction declined?
+- How do I enable international transactions?
+Need: Enable / troubleshoot foreign usage.
+Slots: Destination country; card variant; transaction type; controls.
+Action: Verify international enablement, country / merchant acceptance, limits, conversion and fees.
+
+DC-006 | Card limits / controls
+Customer expressions:
+- What is my ATM withdrawal limit?
+- How can I change my online transaction limit?
+- Can I disable international usage?
+Need: Understand or modify transaction controls.
+Action: Retrieve current card-specific limits and direct to authenticated controls; do not promise a change before confirmation.
+
+DC-007 | Online transaction authentication
+Customer expressions:
+- Why am I asked for an OTP?
+- My online card payment authentication failed.
+- Is it safe to enter the OTP on a payment page?
+Need: Understand authentication.
+Action: Explain approved authentication at a legitimate payment flow; never ask the customer to disclose OTP to the executive or agent.
+
+========================================================================
+8. FOREX / TRAVEL CARD
+========================================================================
+
+FX-001 | Understand Forex / Travel Card
+Customer expressions:
+- What is a forex card?
+- What is a travel card?
+- Should I carry cash or a forex card abroad?
+Need: Understand prepaid foreign-currency travel instrument.
+Action: Explain preloaded currency, eligible overseas retail / online / ATM usage and product controls.
+
+FX-002 | Multi-currency wallet
+Customer expressions:
+- Can one card hold multiple currencies?
+- How many currencies can I load?
+- Do I need a separate card for each country?
+Need: Understand multi-currency functionality.
+Action: Explain current supported currency wallets and product limits. The reviewed FAQ referred to up to 15 currencies; verify current catalogue before quoting.
+
+FX-003 | Forex Card usage / acceptance
+Customer expressions:
+- Can I use it in hotels and restaurants?
+- Can I pay for taxis and shopping?
+- Can I use the card on international websites?
+- Can I withdraw cash abroad?
+Need: Confirm permitted transaction types.
+Action: Explain acceptance depends on card network, merchant / ATM and product restrictions.
+
+FX-004 | Currency not loaded / cross-currency transaction
+Customer expressions:
+- What happens if I pay in a currency I have not loaded?
+- Will the card convert dollars to euros?
+- What exchange rate will apply?
+Need: Understand conversion.
+Action: Retrieve current conversion rules, currency availability and fees; do not quote a speculative rate.
+
+FX-005 | Reload Forex Card
+Customer expressions:
+- Can I reload my travel card?
+- How do I add more foreign currency?
+- How long does a reload take?
+Need: Add funds to travel card.
+Slots: Card variant; currency; amount; travel date.
+Action: Explain authorised reload channels, documentation, limits and processing only from current terms.
+
+FX-006 | Lost Forex Card abroad
+Customer expressions:
+- I lost my travel card overseas.
+- My forex card was stolen while travelling.
+- How do I block my forex card from another country?
+Need: Secure card while travelling.
+Action: Provide official emergency support / blocking route and replacement guidance.
+Priority: Urgent.
+
+FX-007 | Unused foreign currency / refund
+Customer expressions:
+- What happens to the money left on my forex card?
+- Can I encash the remaining balance?
+- Can you transfer unused currency back to my account?
+Need: Redeem residual balance.
+Action: Explain that refund / encashment is subject to product rules, foreign-exchange regulations, documentation, rates and fees. No instant-refund promise.
+
+FX-008 | Foreign exchange compliance
+Customer expressions:
+- How much foreign currency can I take?
+- What documents are needed for travel currency?
+- Can I split the amount across cards?
+Need: Understand regulatory limits and documents.
+Action: Refer to current RBI / FEMA requirements and authorised forex team for complex LRS, remittance or business-travel questions. Never advise evasion or transaction splitting to bypass limits.
+
+========================================================================
+9. PREPAID CARD
+========================================================================
+
+PC-001 | Understand Prepaid Card
+Customer expressions:
+- What is a prepaid card?
+- How does a prepaid card work?
+- Is it like a debit card?
+Need: Understand advance-funded payment instrument.
+Action: Explain loaded-value model, spending limits and eligible usage.
+
+PC-002 | Prepaid Card benefits / use cases
+Customer expressions:
+- What are prepaid cards used for?
+- Can I use one for gifts or employee expenses?
+- Do you have corporate or travel prepaid cards?
+Need: Identify suitable programme category.
+Slots: Gift / corporate / travel / transit / other; sponsor organisation.
+Action: Explain current available variants and programme-specific conditions.
+
+PC-003 | Difference between prepaid, debit and credit cards
+Customer expressions:
+- How is a prepaid card different from a debit card?
+- Is a prepaid card a credit card?
+- Which one uses my bank balance?
+Need: Compare funding and repayment models.
+Action: Explain advance-loaded funds versus linked deposit balance versus Bank-approved credit.
+
+PC-004 | Balance enquiry
+Customer expressions:
+- How much money is left on my prepaid card?
+- How do I check prepaid card balance?
+Need: Check card balance.
+Action: Direct to the official card portal / app / programme channel; authenticate where required.
+
+PC-005 | Reload prepaid card
+Customer expressions:
+- How do I top up my prepaid card?
+- Can I add money again?
+- Is there a reload limit?
+Need: Add funds.
+Action: Identify card programme and explain only authorised reload options, limits and fees.
+
+PC-006 | Refund / reversal
+Customer expressions:
+- The merchant refunded me but I cannot see the money.
+- My prepaid card payment failed.
+- When will the balance be restored?
+Need: Trace refund or failed payment.
+Slots: Transaction date, amount, merchant, reference, card programme.
+Action: Check status using approved process; explain that timing depends on merchant, network and programme rules.
+
+PC-007 | Lost / expired prepaid card
+Customer expressions:
+- I lost my prepaid card.
+- My gift card has expired.
+- What happens to the balance when the card expires?
+Need: Block, replace or understand residual balance.
+Action: Identify exact card programme and sponsor; follow programme-specific terms. Escalate where balance ownership or expiry treatment is unclear.
+
+========================================================================
+10. PERSONAL LOAN
+========================================================================
+
+PL-001 | Understand Personal Loan
+Customer expressions:
+- What is a personal loan?
+- Is it a secured loan?
+- Do I need to pledge property or gold?
+Need: Understand unsecured borrowing.
+Action: Explain unsecured nature and EMI repayment; eligibility and terms are assessed individually.
+
+PL-002 | Personal Loan purpose / permitted use
+Customer expressions:
+- Can I use a personal loan for a wedding?
+- Can I take one for travel or home renovation?
+- What can I spend the loan amount on?
+Need: Understand use of funds.
+Action: Refer to current product terms and any purpose restrictions; do not assume all purposes are accepted.
+
+PL-003 | Personal Loan eligibility
+Customer expressions:
+- Am I eligible for a personal loan?
+- What salary do I need?
+- Can a self-employed person apply?
+Need: Understand eligibility.
+Slots: Employment type; income; age; existing obligations; customer relationship.
+Action: Explain published criteria and route to official eligibility check. Do not guarantee approval.
+
+PL-004 | Interest rate / processing fee / charges
+Customer expressions:
+- What is the personal loan interest rate?
+- Is there a processing fee?
+- Are there foreclosure or late-payment charges?
+Need: Understand borrowing cost.
+Action: Retrieve current offer-specific rate, APR / cost disclosures, fees and applicable tariff. Avoid estimates presented as offers.
+
+PL-005 | EMI / tenure / repayment
+Customer expressions:
+- What will my monthly EMI be?
+- Can I choose the loan tenure?
+- When will my EMI be deducted?
+Need: Understand repayment.
+Slots: Loan amount; tenure; offered rate; repayment date.
+Action: Use approved calculator / offer details; explain EMI components and repayment mandate. Clearly label illustrative calculations.
+
+PL-006 | Application / disbursal status
+Customer expressions:
+- Has my loan been approved?
+- When will the money be credited?
+- How do I track my application?
+Need: Track application and disbursal.
+Slots: Application reference; date; authenticated identity.
+Action: Retrieve actual status from approved system; do not promise disbursal timing.
+
+PL-007 | Existing loan / top-up / balance transfer
+Customer expressions:
+- Can I get a top-up on my personal loan?
+- Can I transfer my loan from another bank?
+- Can I apply if I already have a loan?
+Need: Explore additional borrowing or refinancing.
+Action: Check current product availability, eligibility and total cost; do not imply automatic approval.
+
+PL-008 | Prepayment / foreclosure / part-payment
+Customer expressions:
+- Can I close my loan early?
+- Can I make a part payment?
+- What is the foreclosure charge?
+Need: Reduce or close outstanding loan.
+Slots: Loan account; outstanding amount; proposed date.
+Action: Authenticate and retrieve current loan agreement, foreclosure quote and charges.
+
+PL-009 | Loan repayment problem / overdue EMI
+Customer expressions:
+- My EMI was not deducted.
+- I missed an EMI.
+- Why is my loan showing overdue?
+Need: Resolve repayment / delinquency issue.
+Action: Verify mandate, payment and loan ledger; explain current dues and route to collections / servicing as appropriate. Avoid promising waiver.
+
+========================================================================
+11. HOME LOAN
+========================================================================
+
+HL-001 | Understand Home Loan
+Customer expressions:
+- What is a home loan?
+- Can I borrow to buy a flat?
+- Do you finance construction or renovation?
+Need: Understand home-finance product.
+Action: Explain current eligible purposes and product variants.
+
+HL-002 | Home Loan eligibility / amount
+Customer expressions:
+- How much home loan can I get?
+- What salary is required?
+- Will my spouse's income be considered?
+Need: Estimate eligibility.
+Slots: Income type; co-applicant; existing EMIs; property value; tenure.
+Action: Use approved eligibility assessment; clearly distinguish estimate from sanction.
+
+HL-003 | Interest rate / benchmark / rate type
+Customer expressions:
+- What is the current home loan rate?
+- Is my rate fixed or floating?
+- Why has my EMI or tenure changed?
+Need: Understand pricing and rate movement.
+Action: Retrieve current offer and loan-specific benchmark / spread / reset terms. Do not quote a generic rate as the customer's rate.
+
+HL-004 | EMI / tenure / amortisation
+Customer expressions:
+- What is my home loan EMI?
+- Should I increase my EMI or tenure?
+- How much interest will I pay overall?
+Need: Understand repayment structure.
+Action: Use approved calculator and actual loan terms; identify assumptions and costs.
+
+HL-005 | Documents / legal and technical checks
+Customer expressions:
+- What documents do I need?
+- Why is the property being verified?
+- What is a legal or technical valuation?
+Need: Understand documentation and property assessment.
+Action: Explain standard categories of documents and that exact requirements depend on applicant, property and Bank assessment.
+
+HL-006 | Application / sanction / disbursal
+Customer expressions:
+- Is my home loan sanctioned?
+- Why is disbursal pending?
+- Has the Bank approved the property?
+Need: Track application or conditions precedent.
+Action: Check authenticated application status and outstanding requirements; no guarantee before formal sanction / disbursal.
+
+HL-007 | Balance transfer / top-up
+Customer expressions:
+- Can I transfer my home loan to ICICI Bank?
+- Can I take an additional loan against my existing home loan?
+Need: Explore refinancing or additional finance.
+Action: Compare total cost, fees, remaining tenure and current eligibility; no blanket savings promise.
+
+HL-008 | Part-prepayment / foreclosure
+Customer expressions:
+- Can I prepay my home loan?
+- Will part payment reduce my EMI?
+- How do I get a foreclosure letter?
+Need: Reduce principal or close loan.
+Action: Retrieve account-specific rules, quote and options through approved servicing process.
+
+HL-009 | Property documents / release / NOC
+Customer expressions:
+- When will I get my original property papers?
+- How do I obtain a no-dues certificate?
+- My loan is closed. What happens next?
+Need: Complete post-closure formalities.
+Action: Follow current loan-closure and document-release SOP; do not promise a date without system confirmation.
+
+========================================================================
+12. CAR LOAN
+========================================================================
+
+CL-001 | Understand Car Loan
+Customer expressions:
+- Do you offer car loans?
+- Can I finance a new car?
+- Do you finance used cars?
+Need: Understand vehicle-finance availability.
+Action: Explain current new / used vehicle product scope and eligibility.
+
+CL-002 | Car Loan eligibility / down payment
+Customer expressions:
+- How much can I borrow for a car?
+- How much down payment is required?
+- Can I get a loan for the full car price?
+Need: Understand funding and eligibility.
+Slots: New / used vehicle; price; income; existing obligations.
+Action: Verify current loan-to-value and underwriting criteria; no guaranteed amount.
+
+CL-003 | Interest rate / fees
+Customer expressions:
+- What is the car loan interest rate?
+- What are the processing charges?
+- Are there foreclosure charges?
+Need: Understand loan cost.
+Action: Retrieve current offer-specific pricing and tariff.
+
+CL-004 | EMI / tenure
+Customer expressions:
+- What is the EMI for this car?
+- What tenure can I choose?
+- Can I change my EMI date?
+Need: Understand repayment.
+Action: Use approved calculator and actual offer; verify servicing rules for date changes.
+
+CL-005 | Application / dealer disbursal
+Customer expressions:
+- What is my car loan application status?
+- Has the amount been sent to the dealer?
+- Why is the dealer not seeing the payment?
+Need: Track sanction and disbursal.
+Action: Check actual status, beneficiary and pending conditions; escalate mismatch.
+
+CL-006 | Used car loan
+Customer expressions:
+- Can I get finance for a second-hand car?
+- What is the age limit for the vehicle?
+- Can I buy a used car from an individual?
+Need: Understand used-vehicle eligibility.
+Action: Verify current vehicle age, seller, valuation and documentation conditions.
+
+CL-007 | Prepayment / closure / NOC
+Customer expressions:
+- How do I close my car loan?
+- Can I repay it early?
+- How do I remove the hypothecation?
+Need: Close loan and complete vehicle-record formalities.
+Action: Retrieve foreclosure quote and current NOC / hypothecation-removal process.
+
+========================================================================
+13. EDUCATION LOAN
+========================================================================
+
+EL-001 | Understand Education Loan
+Customer expressions:
+- Do you provide education loans?
+- Can I borrow for studies in India or abroad?
+- What expenses are covered?
+Need: Understand education financing.
+Action: Explain current course, institution, expense and destination eligibility.
+
+EL-002 | Student / co-applicant eligibility
+Customer expressions:
+- Can a student apply without income?
+- Does my parent need to be a co-applicant?
+- Who is responsible for repayment?
+Need: Understand applicant and co-applicant roles.
+Action: Explain current eligibility and co-applicant requirements; avoid assuming a student can borrow independently.
+
+EL-003 | Eligible courses / institutions / countries
+Customer expressions:
+- Is my university eligible?
+- Can I get a loan for an overseas course?
+- Are vocational courses covered?
+Need: Verify course and institution eligibility.
+Action: Check current approved criteria and documentation.
+
+EL-004 | Collateral / security / margin
+Customer expressions:
+- Do I need to provide collateral?
+- Is a guarantor required?
+- How much margin money do I need?
+Need: Understand security conditions.
+Action: Retrieve current loan amount thresholds and case-specific requirements; no generic guarantee.
+
+EL-005 | Interest / moratorium / repayment
+Customer expressions:
+- When does repayment start?
+- Is there a moratorium during my course?
+- Does interest accrue while I study?
+Need: Understand repayment commencement and interest.
+Action: Explain sanctioned agreement terms and current scheme conditions; distinguish repayment moratorium from interest waiver.
+
+EL-006 | Application / disbursal to institution
+Customer expressions:
+- How do I track my education loan?
+- Will the Bank pay my university directly?
+- Why is my tuition fee disbursal pending?
+Need: Track education-loan processing.
+Action: Verify application, fee demand, institution details and pending conditions.
+
+EL-007 | Tax benefit
+Customer expressions:
+- Can I claim tax deduction on education loan interest?
+- Is there a tax benefit for my parents?
+Need: Understand tax treatment.
+Action: Provide only general signposting to current tax law and Bank-issued certificates; refer individual tax advice to a qualified tax professional.
+
+========================================================================
+14. GOLD LOAN
+========================================================================
+
+GL-001 | Understand Gold Loan
+Customer expressions:
+- What is a gold loan?
+- Can I borrow against my jewellery?
+- Do you accept gold ornaments as security?
+Need: Understand secured lending against eligible gold.
+Action: Explain valuation, pledge, repayment and release at a high level; verify current product rules.
+
+GL-002 | Eligible gold / valuation / loan amount
+Customer expressions:
+- How much can I get for my gold?
+- How do you value jewellery?
+- Do stones count in the valuation?
+Need: Understand collateral assessment.
+Slots: Gold item type; purity; net weight; branch / location.
+Action: Explain that final valuation and eligible amount are determined under current Bank process and applicable rules. Do not estimate as a promise.
+
+GL-003 | Interest / charges / tenure
+Customer expressions:
+- What is the gold loan interest rate?
+- Are there processing or valuation fees?
+- How long can I keep the loan?
+Need: Understand cost and tenure.
+Action: Retrieve current scheme-specific rate, charges, tenure and repayment options.
+
+GL-004 | Repayment / renewal / overdue
+Customer expressions:
+- How do I repay my gold loan?
+- Can I renew the loan?
+- What happens if I miss repayment?
+Need: Manage loan obligations.
+Action: Explain sanctioned agreement and current renewal / overdue rules; escalate potential auction or enforcement notices.
+
+GL-005 | Release pledged gold
+Customer expressions:
+- When can I collect my jewellery?
+- I have repaid the loan. How do I get my gold back?
+- What documents do I need for release?
+Need: Retrieve pledged collateral after closure.
+Action: Authenticate borrower, verify full closure and follow branch release SOP.
+
+GL-006 | Auction / notice / dispute
+Customer expressions:
+- I received an auction notice.
+- Can the Bank auction my gold?
+- I disagree with the gold valuation.
+Need: Address a high-impact secured-loan matter.
+Action: Escalate immediately to the authorised gold-loan servicing / grievance team; do not interpret legal notices or promise suspension.
+
+========================================================================
+15. LOAN AGAINST SECURITIES
+========================================================================
+
+LAS-001 | Understand Loan Against Securities
+Customer expressions:
+- Can I borrow against my shares?
+- What is a loan against securities?
+- Do I need to sell my investments to get money?
+Need: Understand secured borrowing using eligible securities.
+Action: Explain pledge / lien-based facility at a high level and that eligible securities and limits are subject to Bank policy.
+
+LAS-002 | Eligible securities / valuation / limit
+Customer expressions:
+- Which shares can I pledge?
+- How much loan can I get against my portfolio?
+- Do mutual funds qualify?
+Need: Understand eligible collateral and borrowing value.
+Slots: Security type; issuer / scheme; portfolio value.
+Action: Retrieve current eligible-security list, valuation and applicable margin / haircut. Never promise a loan-to-value amount from memory.
+
+LAS-003 | Pledge / lien / release
+Customer expressions:
+- How do I pledge my shares?
+- How can I release my securities?
+- Why is there a lien on my investment?
+Need: Understand collateral operations.
+Action: Explain authorised pledge and release workflow; authenticate and verify loan status.
+
+LAS-004 | Interest / repayment / margin call
+Customer expressions:
+- What interest will I pay?
+- How do I repay the loan?
+- What happens if my shares fall in value?
+Need: Understand cost and collateral risk.
+Action: Explain current loan terms, margin maintenance and consequences of a shortfall; escalate any active margin call urgently.
+
+LAS-005 | Corporate action / security eligibility change
+Customer expressions:
+- What happens if my pledged shares split?
+- Can I sell shares that are pledged?
+- What if a security becomes ineligible?
+Need: Understand effect of portfolio events.
+Action: Refer to current agreement and securities operations team; do not assume collateral release or substitution is automatic.
+
+========================================================================
+16. LOAN AGAINST MUTUAL FUNDS
+========================================================================
+
+LAMF-001 | Understand Loan Against Mutual Funds
+Customer expressions:
+- Can I get a loan against my mutual funds?
+- Do I have to redeem my mutual fund units?
+- How does this facility work?
+Need: Understand borrowing against eligible mutual-fund holdings.
+Action: Explain lien / pledge-based facility and that investments remain subject to collateral restrictions.
+
+LAMF-002 | Eligible schemes / loan amount
+Customer expressions:
+- Which mutual funds are accepted?
+- Can I borrow against an equity fund?
+- How much can I get against my units?
+Need: Determine eligible schemes and collateral value.
+Slots: Scheme / fund house; equity / debt category; holding value.
+Action: Check current eligible scheme list, valuation, haircut and limit.
+
+LAMF-003 | Lien marking / release
+Customer expressions:
+- How do I mark a lien on my mutual funds?
+- How do I remove the lien?
+- Why can't I redeem my units?
+Need: Understand collateral restriction and release.
+Action: Explain approved lien process; confirm outstanding facility before release.
+
+LAMF-004 | Interest / repayment / margin shortfall
+Customer expressions:
+- What is the interest rate?
+- How do I repay?
+- What if my mutual fund NAV falls?
+Need: Understand loan cost and collateral risk.
+Action: Retrieve current loan terms and margin requirements; escalate active shortfall / invocation notices.
+
+LAMF-005 | SIP / redemption while units are pledged
+Customer expressions:
+- Can I continue my SIP?
+- Can I redeem pledged units?
+- What happens to dividends or distributions?
+Need: Understand investment activity during pledge.
+Action: Check current scheme, depository / registrar and loan agreement rules; do not promise free redemption.
+
+========================================================================
+17. MUTUAL FUNDS
+========================================================================
+
+MF-001 | Understand Mutual Funds
+Customer expressions:
+- What is a mutual fund?
+- How does mutual fund investing work?
+- Is a mutual fund the same as a fixed deposit?
+Need: Understand pooled investment product and market risk.
+Action: Explain NAV, units, underlying assets and that returns are not guaranteed.
+
+MF-002 | Types of mutual funds
+Customer expressions:
+- What are equity and debt funds?
+- What is a hybrid fund?
+- Which fund categories are available?
+Need: Understand fund categories.
+Action: Explain broad categories and risk characteristics neutrally; retrieve current product catalogue.
+
+MF-003 | SIP / lump-sum investment
+Customer expressions:
+- What is an SIP?
+- Should I invest monthly or one time?
+- How do I start a mutual fund SIP?
+Need: Understand investment methods and set-up.
+Action: Explain periodic versus one-time investment; direct to approved transaction / suitability process.
+
+MF-004 | Mutual fund returns / NAV
+Customer expressions:
+- How much return will I get?
+- Why has my NAV fallen?
+- Is my investment guaranteed?
+Need: Understand performance and valuation.
+Action: Explain market-linked variability, NAV and historical-versus-future distinction. Never guarantee returns.
+
+MF-005 | Risk / suitability
+Customer expressions:
+- Which mutual fund is best for me?
+- Is this fund safe?
+- Should I invest in an equity fund?
+Need: Understand risk and suitability.
+Slots: Goal, horizon, risk profile, liquidity needs.
+Action: Use approved suitability framework and disclosures; do not provide an unsupported personalised recommendation.
+
+MF-006 | Purchase / redemption / switch
+Customer expressions:
+- How do I buy mutual funds?
+- How can I withdraw my investment?
+- Can I switch from one scheme to another?
+Need: Execute or understand investment transaction.
+Slots: Scheme; amount / units; folio; transaction type.
+Action: Use authenticated approved transaction route; explain applicable cut-off, NAV, exit load and settlement only from current terms.
+
+MF-007 | Fees / tax / exit load
+Customer expressions:
+- What charges apply to mutual funds?
+- Is there an exit load?
+- How are mutual fund gains taxed?
+Need: Understand costs and tax treatment.
+Action: Retrieve scheme documents and current tax guidance; refer individual tax advice to a qualified professional.
+
+MF-008 | Statement / portfolio / folio
+Customer expressions:
+- Where can I see my mutual fund holdings?
+- How do I download my statement?
+- What is my folio number?
+Need: Access portfolio information.
+Action: Authenticate and direct to official investment / registrar channel.
+
+========================================================================
+18. DEMAT ACCOUNT
+========================================================================
+
+DEM-001 | Understand Demat Account
+Customer expressions:
+- What is a Demat account?
+- Why do I need a demat account?
+- Is it the same as a trading account?
+Need: Understand electronic securities holding.
+Action: Explain dematerialised holdings and distinction between demat and trading account.
+
+DEM-002 | Open Demat Account / eligibility
+Customer expressions:
+- How do I open a demat account?
+- Can I open one online?
+- What documents are required?
+Need: Open / understand account.
+Slots: Resident / NRI status; individual / joint; KYC status.
+Action: Explain current eligibility, KYC and account-opening process.
+
+DEM-003 | Demat charges / AMC / transaction fees
+Customer expressions:
+- What is the annual maintenance charge?
+- Are there charges for selling shares?
+- Why was I charged a DP fee?
+Need: Understand depository charges.
+Action: Retrieve current Schedule of Charges and explain charge trigger; do not quote historic fees.
+
+DEM-004 | Holdings / statement / transaction history
+Customer expressions:
+- Where can I see my shares?
+- How do I download my demat statement?
+- My shares are missing from the account.
+Need: View or investigate securities holdings.
+Action: Authenticate and reconcile depository / broker records; escalate missing securities.
+
+DEM-005 | Dematerialisation / rematerialisation / transfer
+Customer expressions:
+- How do I convert physical shares to demat?
+- Can I transfer shares to another demat account?
+- How do I close my demat account?
+Need: Process securities movement or account change.
+Action: Explain current DP forms, verification and applicable charges; use authorised operations process.
+
+DEM-006 | Pledge / unpledge securities
+Customer expressions:
+- How do I pledge my shares?
+- Why are my shares blocked?
+- How can I unpledge them?
+Need: Understand securities encumbrance.
+Action: Identify purpose and linked facility; verify authorised pledge / release request.
+
+DEM-007 | Corporate actions
+Customer expressions:
+- Where are my bonus shares?
+- Why have I not received dividend shares?
+- What happened after a stock split?
+Need: Understand corporate-action credit.
+Action: Check record date, issuer / RTA / depository processing and account details; escalate discrepancies.
+
+========================================================================
+19. NATIONAL PENSION SYSTEM (NPS)
+========================================================================
+
+NPS-001 | Understand NPS
+Customer expressions:
+- What is NPS?
+- Is NPS a pension scheme?
+- How does the National Pension System work?
+Need: Understand retirement savings framework.
+Action: Explain contribution-based retirement account, investment choices and exit rules at a high level; avoid guaranteed-return claims.
+
+NPS-002 | Open NPS account / eligibility
+Customer expressions:
+- How can I open an NPS account?
+- Who is eligible for NPS?
+- What is a PRAN?
+Need: Open / understand NPS account.
+Slots: Age; citizenship / eligibility; existing PRAN; account type.
+Action: Explain current eligibility and official registration process.
+
+NPS-003 | Contributions / top-up
+Customer expressions:
+- How do I contribute to NPS?
+- Can I make an extra contribution?
+- How often can I invest?
+Need: Make contributions.
+Action: Explain approved contribution channels, minimums and current rules; verify account-specific status.
+
+NPS-004 | Investment choice / returns / risk
+Customer expressions:
+- Which NPS fund should I choose?
+- What returns does NPS give?
+- Can I change my asset allocation?
+Need: Understand investment options and risk.
+Action: Explain available asset classes and market-linked risk; do not guarantee returns or provide unsupported personalised allocation.
+
+NPS-005 | Tax benefits
+Customer expressions:
+- What tax benefit do I get under NPS?
+- Can I claim an NPS deduction?
+Need: Understand tax treatment.
+Action: Refer to current tax law and official contribution statement; no personalised tax conclusion without qualified advice.
+
+NPS-006 | Withdrawal / exit / annuity
+Customer expressions:
+- When can I withdraw NPS money?
+- Can I exit before retirement?
+- Do I have to buy an annuity?
+Need: Understand withdrawal and exit conditions.
+Action: Retrieve current PFRDA / NPS rules applicable to subscriber and account type; escalate complex or exceptional cases.
+
+NPS-007 | PRAN / account servicing
+Customer expressions:
+- I forgot my PRAN.
+- How do I update my details?
+- How can I check my NPS balance?
+Need: Service an NPS account.
+Action: Use authorised CRA / NPS / Bank route; authenticate before disclosing account details.
+
+========================================================================
+20. PUBLIC PROVIDENT FUND (PPF)
+========================================================================
+
+PPF-001 | Understand PPF
+Customer expressions:
+- What is a PPF account?
+- Is PPF a government savings scheme?
+- How long does PPF run?
+Need: Understand long-term small-savings product.
+Action: Explain tenure, contribution framework and government-notified terms; verify current rules.
+
+PPF-002 | Open PPF account / eligibility
+Customer expressions:
+- Can I open a PPF account online?
+- Can I have more than one PPF account?
+- Can I open one for my child?
+Need: Understand account-opening eligibility.
+Slots: Applicant; minor relationship; existing PPF account; residency.
+Action: Verify current statutory eligibility and account-opening process.
+
+PPF-003 | Contribution / minimum / maximum
+Customer expressions:
+- How much should I deposit in PPF?
+- What is the minimum yearly contribution?
+- What is the maximum I can invest?
+Need: Understand contribution limits.
+Action: Retrieve current statutory limits and Bank process; never quote an outdated limit.
+
+PPF-004 | Interest rate / calculation
+Customer expressions:
+- What is the PPF interest rate?
+- How is interest calculated?
+- When is interest credited?
+Need: Understand interest.
+Action: Use current government-notified rate and prescribed calculation method; avoid historic rates.
+
+PPF-005 | Tenure / extension
+Customer expressions:
+- When does my PPF mature?
+- Can I extend my PPF account?
+- What happens after 15 years?
+Need: Understand maturity and continuation.
+Action: Explain current extension options and election deadlines from applicable rules.
+
+PPF-006 | Loan / partial withdrawal / premature closure
+Customer expressions:
+- Can I take a loan against PPF?
+- When can I withdraw money?
+- Can I close PPF early?
+Need: Understand liquidity options.
+Action: Check account-opening date, year of account, purpose and current statutory conditions; no blanket promise.
+
+PPF-007 | Tax treatment / statement
+Customer expressions:
+- Is PPF tax free?
+- Can I claim a deduction?
+- How do I get my PPF statement?
+Need: Understand tax and records.
+Action: Refer to current tax rules and authenticated statement channel; individual tax advice to a qualified professional.
+
+========================================================================
+21. SENIOR CITIZEN SAVINGS ACCOUNT / SCHEME
+========================================================================
+
+SC-001 | Understand senior-citizen savings offering
+Customer expressions:
+- What savings account is available for senior citizens?
+- Do you have special benefits for pensioners?
+- Is there a senior citizen account?
+Need: Identify relevant deposit / savings product.
+Action: Clarify whether customer means a Bank savings-account variant or the government Senior Citizens' Savings Scheme (SCSS); do not conflate them.
+
+SC-002 | Eligibility / age
+Customer expressions:
+- Who can open a senior citizen account?
+- What is the minimum age?
+- Can a retired person below 60 apply?
+Need: Understand eligibility.
+Action: Verify exact product and current age / retirement criteria.
+
+SC-003 | Interest rate / deposit terms
+Customer expressions:
+- What interest rate do senior citizens get?
+- How often is interest paid?
+- Is the rate fixed?
+Need: Understand deposit return and term.
+Action: Retrieve current rate and scheme rules; distinguish Bank savings deposit from SCSS.
+
+SC-004 | Deposit / withdrawal / premature closure
+Customer expressions:
+- How much can I deposit?
+- Can I withdraw before maturity?
+- What is the penalty for early closure?
+Need: Understand liquidity and limits.
+Action: Retrieve current scheme-specific contribution, tenure and premature-closure conditions.
+
+SC-005 | Nomination / joint holding
+Customer expressions:
+- Can I add my spouse as joint holder?
+- How do I add a nominee?
+- What happens if the account holder passes away?
+Need: Understand ownership, nomination and claim process.
+Action: Explain general distinction between nominee and joint holder; deceased-customer cases require specialist process and verified documents.
+
+========================================================================
+22. LIFE INSURANCE
+========================================================================
+
+LI-001 | Understand Life Insurance
+Customer expressions:
+- What is life insurance?
+- Why do I need life cover?
+- What is the difference between term and savings insurance?
+Need: Understand protection / insurance product categories.
+Action: Explain product purpose, premium, cover and policy terms; distinguish insurance from deposit or guaranteed investment.
+
+LI-002 | Product types / coverage
+Customer expressions:
+- What types of life insurance are available?
+- What is a term plan?
+- Does the policy provide maturity benefits?
+Need: Understand policy design.
+Action: Retrieve current insurer product brochure and policy wording; explain exclusions and benefit conditions accurately.
+
+LI-003 | Premium / sum assured / policy term
+Customer expressions:
+- How much premium will I pay?
+- What cover should I choose?
+- How long will the policy run?
+Need: Understand policy parameters.
+Action: Use insurer-approved illustration / quotation and suitability disclosures; do not invent a premium or recommend cover without assessment.
+
+LI-004 | Eligibility / medical requirements
+Customer expressions:
+- Can I get insurance at my age?
+- Do I need a medical test?
+- Will my health history affect approval?
+Need: Understand underwriting.
+Action: Explain that insurer underwriting determines acceptance, premium and conditions. Do not guarantee issuance.
+
+LI-005 | Policy servicing / documents
+Customer expressions:
+- How do I download my policy?
+- Can I change my nominee?
+- How do I update my address?
+Need: Service an existing policy.
+Action: Identify insurer and policy; use official insurer servicing route and authentication.
+
+LI-006 | Premium payment / lapse / revival
+Customer expressions:
+- I missed my premium.
+- Has my policy lapsed?
+- Can I revive the policy?
+Need: Restore or maintain policy status.
+Action: Retrieve policy-specific grace period, lapse and revival rules; avoid assuring reinstatement.
+
+LI-007 | Claim / death benefit
+Customer expressions:
+- How do I make a life insurance claim?
+- What documents are required after the policyholder dies?
+- How long will the claim take?
+Need: Initiate claim.
+Action: Treat sensitively; provide insurer's current claim process and documentation; no guarantee of claim acceptance or timeline.
+Priority: Sensitive / specialist escalation.
+
+LI-008 | Surrender / cancellation / free-look
+Customer expressions:
+- Can I cancel my policy?
+- How much will I get if I surrender?
+- Can I return the policy after purchase?
+Need: Understand exit rights and value.
+Action: Retrieve policy-specific free-look, surrender value, deductions and timelines; do not estimate without insurer data.
+
+========================================================================
+23. CAR INSURANCE
+========================================================================
+
+CI-001 | Understand Car Insurance
+Customer expressions:
+- What is motor insurance?
+- Is third-party insurance enough?
+- What is comprehensive car insurance?
+Need: Understand motor cover.
+Action: Explain third-party liability versus own-damage / comprehensive cover and current legal requirements.
+
+CI-002 | Policy coverage / add-ons
+Customer expressions:
+- Is my car covered for flood damage?
+- What is zero depreciation?
+- Does insurance cover engine damage?
+Need: Understand coverage and exclusions.
+Slots: Insurer; policy type; add-on; incident type.
+Action: Read actual policy wording and add-ons; never infer coverage from product name alone.
+
+CI-003 | Premium / IDV / renewal
+Customer expressions:
+- How much will car insurance cost?
+- What is IDV?
+- Why has my renewal premium increased?
+Need: Understand quote and renewal.
+Action: Retrieve current quote, vehicle details, IDV, add-ons, claims history and insurer pricing. No generic premium promise.
+
+CI-004 | Buy / renew / transfer policy
+Customer expressions:
+- How do I buy car insurance?
+- My policy is expiring. How do I renew?
+- I bought a used car. How do I transfer insurance?
+Need: Obtain or transfer cover.
+Action: Direct to authorised insurer / Bank distribution process; verify vehicle and policy details.
+
+CI-005 | Claim after accident / damage
+Customer expressions:
+- I met with an accident. How do I claim?
+- My car was damaged in a flood.
+- Can I get cashless repair?
+Need: Initiate motor claim.
+Action: Prioritise safety and emergency services where needed; follow insurer notification, survey, garage and documentation process. No guarantee of admissibility.
+
+CI-006 | Theft / total loss
+Customer expressions:
+- My car has been stolen.
+- What should I do if the car is a total loss?
+Need: Initiate theft / total-loss claim.
+Action: Advise prompt police and insurer notification and required documents; specialist claims escalation.
+
+CI-007 | No-claim bonus / deductible
+Customer expressions:
+- What is NCB?
+- Will I lose my bonus if I claim?
+- What is a deductible?
+Need: Understand premium and claim contribution.
+Action: Explain using actual policy terms and claim history; do not promise NCB retention.
+
+========================================================================
+24. TRAVEL INSURANCE
+========================================================================
+
+TI-001 | Understand Travel Insurance
+Customer expressions:
+- What is travel insurance?
+- Do I need insurance for international travel?
+- What does a travel policy cover?
+Need: Understand travel protection.
+Action: Explain common cover categories while emphasising policy-specific limits and exclusions.
+
+TI-002 | Coverage / exclusions
+Customer expressions:
+- Does it cover medical emergencies?
+- Is baggage loss covered?
+- Does it cover flight cancellation?
+- Are pre-existing conditions covered?
+Need: Interpret policy cover.
+Slots: Destination; travel dates; policy; incident / condition.
+Action: Retrieve actual policy wording, exclusions, sub-limits and add-ons. Never guarantee cover.
+
+TI-003 | Premium / eligibility / destination
+Customer expressions:
+- How much does travel insurance cost?
+- Can senior citizens buy it?
+- Is my destination covered?
+Need: Understand quote and eligibility.
+Action: Use current insurer quotation and underwriting rules; verify age, destination, trip duration and purpose.
+
+TI-004 | Buy / extend / amend policy
+Customer expressions:
+- How do I buy travel insurance?
+- Can I extend my policy because my trip is delayed?
+- Can I correct my travel dates?
+Need: Policy purchase or amendment.
+Action: Check insurer rules and timing; do not assume extension is possible after expiry or after an incident.
+
+TI-005 | Medical emergency / assistance abroad
+Customer expressions:
+- I am hospitalised overseas. Whom should I call?
+- How do I get emergency assistance?
+Need: Immediate assistance under policy.
+Action: Direct to insurer's 24-hour assistance number / emergency process shown in policy documents; prioritise local emergency services.
+Priority: Urgent.
+
+TI-006 | Travel claim / reimbursement
+Customer expressions:
+- How do I claim for lost baggage?
+- My flight was cancelled. Can I claim?
+- What documents are needed for reimbursement?
+Need: Submit claim.
+Action: Provide insurer-specific notice, evidence and documentation process; no guarantee of admissibility or payment.
+
+========================================================================
+25. CAMPUS POWER
+========================================================================
+
+CP-001 | Understand Campus Power
+Customer expressions:
+- What is Campus Power?
+- Is this a student banking platform?
+- What services are available for students?
+Need: Understand the Campus Power proposition.
+Action: Explain the current platform / programme scope using official current information; do not assume every feature is available to every institution or student.
+
+CP-002 | Student registration / access
+Customer expressions:
+- How do I register on Campus Power?
+- I cannot log in.
+- My college has shared a Campus Power link. What should I do?
+Need: Register or access platform.
+Slots: Institution; student status; error; official link source.
+Action: Use verified institution / Bank channel; avoid unknown links and credential sharing.
+
+CP-003 | Student banking / account services
+Customer expressions:
+- Can I open a student account through Campus Power?
+- What banking services are available?
+- Do I get a debit card?
+Need: Understand student banking linkage.
+Action: Verify institution programme and current account variant; explain eligibility and terms.
+
+CP-004 | Education / campus services
+Customer expressions:
+- Can I find education-related services here?
+- Does Campus Power help with fees or student offers?
+- What benefits are available to my college?
+Need: Understand non-banking platform features.
+Action: Retrieve current institution-specific feature catalogue; do not promise benefits not enabled for that institution.
+
+CP-005 | Technical support / institution mapping
+Customer expressions:
+- My college is not listed.
+- My student details are not being accepted.
+- The app is showing an error.
+Need: Resolve platform access / mapping.
+Slots: Institution; registered identifier; error text; device / app version.
+Action: Troubleshoot non-sensitive details and route to authorised Campus Power support.
+
+========================================================================
+26. CROSS-PRODUCT INTENT ROUTING AND ENTITY SLOTS
+========================================================================
+
+When a query is ambiguous, identify the product before answering.
+
+Common product entities:
+- Account: Savings Account, Salary Account, BSBDA, minor account, joint account, senior-citizen account, PPF, SCSS.
+- Cards: Credit Card, Debit Card, Forex / Travel Card, Prepaid Card.
+- Loans: Personal Loan, Home Loan, Car Loan, Education Loan, Gold Loan, Loan Against Securities, Loan Against Mutual Funds.
+- Investments: Mutual Funds, Demat Account, NPS, PPF.
+- Insurance: Life Insurance, Car Insurance, Travel Insurance.
+- Platform: Campus Power.
+- Digital channel: Net Banking, iMobile, website, ATM, branch, customer care.
+
+Common slots / entities to extract when relevant:
+- product_name
+- product_variant
+- customer_segment
+- account_number_token (masked / secure reference only; never request full details in open chat)
+- card_type
+- application_reference
+- service_request_reference
+- transaction_date
+- transaction_time
+- transaction_amount
+- transaction_reference
+- merchant_name
+- channel
+- error_message
+- loan_type
+- loan_amount
+- tenure
+- EMI
+- scheme_name
+- policy_number_token (masked / secure reference only)
+- insurer_name
+- travel_destination
+- travel_dates
+- vehicle_registration_token (masked where appropriate)
+- institution_name
+- customer_preferred_language
+
+Never collect more information than necessary. Sensitive identifiers must be handled only through approved secure flows.
+
+========================================================================
+27. PRIORITY, RISK AND ESCALATION TAXONOMY
+========================================================================
+
+P0 — CRITICAL / IMMEDIATE SECURITY RESPONSE
+Examples:
+- Unauthorised debit or card transaction.
+- Lost / stolen card with potential misuse.
+- Suspected account takeover, phishing or credential compromise.
+- Customer reports active fraud.
+Handling:
+- Follow the Bank's urgent fraud and blocking SOP immediately.
+- Do not keep the customer in routine FAQ flow.
+- Never request OTP, PIN, CVV or password.
+
+P1 — HIGH / SPECIALIST OR COMPLAINT ESCALATION
+Examples:
+- Formal complaint or repeated unresolved service failure.
+- Loan auction / enforcement notice.
+- Insurance death claim or serious claim dispute.
+- Missing securities / disputed investment transaction.
+- Deceased-customer servicing.
+- Legal notice, court order, regulatory complaint.
+Handling:
+- Capture concise issue summary and references through approved workflow.
+- Transfer to authorised team.
+- Do not interpret legal documents or promise a particular outcome.
+
+P2 — ACCOUNT-SPECIFIC SERVICING
+Examples:
+- Balance, statement, card limit, application status, loan outstanding, policy status, personal-detail update.
+Handling:
+- Authenticate first.
+- Retrieve data from approved system.
+- Do not infer or disclose based on public FAQ information.
+
+P3 — GENERAL PRODUCT INFORMATION
+Examples:
+- What is a product?
+- What are the general features?
+- What documents are normally needed?
+Handling:
+- Answer from current approved knowledge base.
+- Add variant / eligibility caveats where relevant.
+
+========================================================================
+28. NEGATIVE INTENTS / OUT-OF-SCOPE REQUESTS
+========================================================================
+
+OUT-001 | Customer asks agent to reveal or collect secret credentials
+Examples: "I'll tell you my OTP"; "Can you read my PIN back?"
+Response: Stop the disclosure; tell customer never to share authentication secrets.
+
+OUT-002 | Customer asks for guaranteed loan / card approval
+Examples: "Confirm I will get approved"; "Guarantee a limit of five lakh."
+Response: Explain that approval and limits are subject to Bank assessment.
+
+OUT-003 | Customer asks for guaranteed investment returns
+Examples: "Tell me which fund will definitely double"; "Guarantee NPS returns."
+Response: Explain market / product risks and retrieve approved disclosures.
+
+OUT-004 | Customer asks for guaranteed insurance claim acceptance
+Examples: "Confirm my claim will be paid."
+Response: Explain that the insurer assesses the claim under policy terms.
+
+OUT-005 | Customer asks to bypass KYC / regulatory controls
+Examples: "Can I avoid PAN?"; "Can I split forex transactions to bypass limits?"
+Response: Do not assist evasion. Explain that applicable regulatory and Bank requirements must be followed.
+
+OUT-006 | Customer requests another person's private account information
+Examples: "Tell me my spouse's balance"; "Give me my employee's account details."
+Response: Do not disclose without verified authority and permissions.
+
+OUT-007 | Customer asks for a tax / legal / investment conclusion beyond approved scope
+Response: Provide neutral general information and direct to qualified professional / authorised Bank specialist.
+
+========================================================================
+29. TRAINING EXAMPLES — SAME INTENT, DIFFERENT WORDING
+========================================================================
+
+Intent: SAV-002 (Minimum balance / MAB)
+- How much money should I maintain?
+- Is there a minimum balance penalty?
+- What is the average balance requirement?
+- I kept money in the account for most of the month. Why was I charged?
+- Is this a zero-balance account?
+
+Intent: DIG-003 (Password generation / reset)
+- I forgot my login password.
+- I cannot create my password online.
+- The unique number is not coming.
+- My registered mobile number is correct but the reset is failing.
+- How do I reset my internet banking credentials?
+
+Intent: CC-012 (Statement / minimum due)
+- What is MAD?
+- Do I have to pay the full bill?
+- Why is interest charged after I paid the minimum?
+- What is the total outstanding on my statement?
+- When is my card payment due?
+
+Intent: DC-004 (Lost / stolen debit card)
+- My ATM card is missing.
+- I left my debit card in a cab.
+- Someone took my card.
+- Please stop my card immediately.
+- I need to block my card.
+
+Intent: PL-005 (EMI / tenure)
+- What will my monthly instalment be?
+- How much do I need to pay every month?
+- Can I select a longer repayment period?
+- What is the EMI date?
+- Can you calculate the monthly payment?
+
+Intent: MF-004 (Returns / NAV)
+- Why is my mutual fund value down?
+- How much profit will I make?
+- Is my investment guaranteed?
+- Why did the NAV change?
+- What return should I expect?
+
+Intent: TI-005 (Emergency assistance abroad)
+- I am in hospital overseas.
+- I need medical help while travelling.
+- My travel policy has an emergency number?
+- Who can arrange assistance abroad?
+- I need help now while outside India.
+
+========================================================================
+30. RESPONSE CONSTRUCTION AND CUSTOMER EXPERIENCE RULES
+========================================================================
+
+For every real customer interaction:
+- Begin with an appropriate greeting and introduction, in line with the channel and time of day.
+- Acknowledge the customer's concern without sounding scripted or dismissive.
+- Answer the actual question first.
+- Explain conditions, fees, limits, eligibility and next steps only when relevant.
+- Authenticate before account-specific disclosure or action.
+- Do not expose internal system notes, confidence scores, routing labels or model reasoning.
+- Close courteously and check whether the customer needs further assistance.
+
+Suggested greeting:
+"Good morning/afternoon/evening. Thank you for contacting ICICI Bank. My name is [Executive Name]. How may I assist you today?"
+
+Suggested acknowledgement:
+"I understand your concern. Let me explain the applicable process."
+
+Suggested clarification:
+"To guide you correctly, may I confirm whether you are referring to your Debit Card or Credit Card?"
+
+Suggested safe credential reminder:
+"For your security, please do not share your OTP, PIN, CVV or password with anyone, including someone claiming to represent the Bank."
+
+Suggested closing:
+"Is there anything else I can help you with today? Thank you for contacting ICICI Bank. Have a good day."
+
+========================================================================
+31. SOURCE AND GOVERNANCE NOTE
+========================================================================
+
+This intent library is derived from the 24 ICICI Bank personal-banking FAQ topic areas supplied by the requester and the related contextual training knowledge base / probable transcript.
+
+The earlier knowledge-base preparation identified a source limitation: some supplied FAQ pages contain expandable or dynamic content that was not fully exposed in the web-readable extraction. This library therefore represents a broad, contextual intent taxonomy, not a certified exhaustive list of every question on the live pages.
+
+Before production deployment:
+1. Compare every intent and response mapping against the fully expanded current official FAQs.
+2. Add all missing FAQ question variants and product-specific intents.
+3. Validate product names, eligibility, rates, fees, limits, benefits, timelines, documentation and channel journeys.
+4. Add current internal circulars, SOPs, approved scripts and escalation contacts.
+5. Have Product, Operations, Information Security, Risk, Legal and Compliance owners approve the relevant sections.
+6. Maintain version control and a periodic review process.
+7. Test with real-world paraphrases, misspellings, code-switching and multilingual customer utterances.
+8. Monitor false matches, missed intents, escalation accuracy and customer outcomes.
+
+Suggested machine-learning / retrieval fields for each intent record:
+intent_id
+product
+intent_name
+canonical_question
+example_utterances
+required_slots
+optional_slots
+response_topic
+authentication_required
+priority
+escalation_route
+negative_constraints
+source_reference
+last_reviewed_date
+owner
+status
+
+END OF CUSTOMER INTENT LIBRARY
